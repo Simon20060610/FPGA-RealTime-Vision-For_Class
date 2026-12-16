@@ -1,4 +1,4 @@
-module led(
+module led#(parameter TIME_20MS = 20'b1000_000)(
     input               clk     ,
     input               rst_n   ,
     input       [1:0]   key     ,//端口引脚传递进来 未消抖的按键
@@ -6,11 +6,11 @@ module led(
 );
 
     wire    [1:0]   key_out ;
-    key inst_key(
+    key#(.TIME_20MS(TIME_20MS)) inst_key(
         .clk     (clk       ),
         .rst_n   (rst_n     ),
-        .key_in  (key[0]    ), //端口引脚传递未消抖的按键 低位
-        .key_out (key_out[0])  //输出消抖完成的按键
+        .key_in  (key    ), //端口引脚传递未消抖的按键 低位
+        .key_out (key_out)  //输出消抖完成的按键
     );
 
     key inst_key1(

@@ -5,7 +5,7 @@ module tb();
     reg [1:0] key;
     wire [3:0] led;
 
-    led inst_led(
+    led#(.TIME_20MS(200)) inst_led(
         .clk(clk),
         .rst_n(rst_n),
         .key(key),

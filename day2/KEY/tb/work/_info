@@ -9,7 +9,7 @@ z2
 cModel Technology
 Z0 dD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day2/KEY/tb
 vkey
-Z1 !s110 1797319966
+Z1 !s110 1797383117
 !i10b 1
 !s100 4a5:ID9I4ZDPR:?beUHY02
 IWEPi5T8C3cFN=WO=nJ4`S2
@@ -23,7 +23,7 @@ Z3 OV;L;10.5b;63
 r1
 !s85 0
 31
-Z4 !s108 1797319966.000000
+Z4 !s108 1797383117.000000
 !s107 ../rtl/key.v|
 !s90 -reportprogress|300|../rtl/key.v|
 !i113 1
@@ -31,11 +31,11 @@ Z5 tCvgOpt 0
 vled
 R1
 !i10b 1
-!s100 2j9z3e6ZcVEV:@^dco0Zh3
-IGJ2oDSNQ>zWCzdDJmWD5=2
+!s100 J1XE]d0Q>z][`^f5nc8][1
+ITQF;=UzZaBJ7UU>G4leaW3
 R2
 R0
-w1797306465
+w1797383063
 8../rtl/led.v
 F../rtl/led.v
 L0 1
@@ -51,11 +51,11 @@ R5
 vtb
 R1
 !i10b 1
-!s100 NKd6B:0Hl:l19f7[_3hl=0
-IEz@AaIaBlW<?HJaYzbCFD0
+!s100 ejJHa0V@<:_JD[dT=9nP<3
+Ij2nAmen?Nla`i:`6WGB<O0
 R2
 R0
-w1797319705
+w1797383088
 8tb.v
 Ftb.v
 L0 2
