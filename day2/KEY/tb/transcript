@@ -43,3 +43,5 @@
 # ** Note: $stop    : tb.v(40)
 #    Time: 68060 ns  Iteration: 0  Instance: /tb
 # Break in Module tb at tb.v line 40
+# End time: 09:36:23 on Dec 16,2026, Elapsed time: 0:31:06
+# Errors: 0, Warnings: 2
