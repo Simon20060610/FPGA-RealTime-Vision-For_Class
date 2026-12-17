@@ -1,0 +1,238 @@
+{
+	"Jsq": {
+		"prefix": "Jsq",
+		"body": [
+		"always @(posedge clk or negedge rst_n)begin "
+		"	if(!rst_n)begin" 
+		"		cnt <= 0;"
+		"	end "
+		"	else if(add_cnt)begin "
+		"		if(end_cnt)begin "
+		"			cnt <= 0;"
+		"		end" 
+		"		else begin "
+		"			cnt <= cnt + 1;"
+		"		end "
+		"	end" 
+		" 	else begin "
+		"		cnt <= cnt;"
+		"	end "
+		"end "
+	   
+		"assign add_cnt = ;"
+		"assign end_cnt = add_cnt && cnt ==  ;"
+		],
+		"description": "counter*1"
+   }
+
+   "Jsq2":{
+	"Print to console": {
+	   "prefix": "Jsq2",
+	   "body": [
+		"always @(posedge clk or negedge rst_n)begin "
+		"	if(!rst_n)begin" 
+		"		cnt0 <= 0;"
+		"	end "
+		"	else if(add_cnt0)begin "
+		"		if(end_cnt0)begin "
+		"			cnt0 <= 0;"
+		"		end" 
+		"		else begin "
+		"			cnt0 <= cnt0 + 1;"
+		"		end "
+		"	end"
+		"	else begin "
+		"		cnt0 <= cnt0; "
+		"	end " 
+		"end "
+	  
+		"assign add_cnt0 = ;"
+		"assign end_cnt0 = add_cnt0 && cnt0 ==  ;"
+		"										"
+		"always @(posedge clk or negedge rst_n)begin "
+		"	if(!rst_n)begin" 
+		"		cnt1 <= 0;"
+		"	end "
+		"	else if(add_cnt1)begin "
+		"		if(end_cnt1)begin "
+		"			cnt1 <= 0;"
+		"		end" 
+		"		else begin "
+		"			cnt1 <= cnt1 + 1;"
+		"		end "
+		"	end" 
+		"	else begin "
+		"		cnt1 <= cnt1; "
+		"	end " 
+		"end "
+	  
+		"assign add_cnt1 = ;"
+		"assign end_cnt1 = add_cnt1 && cnt1 ==  ;"
+	   ],
+	   "description": "counter*2"
+   }
+
+   "Shixu": {
+	  "prefix": "Shixu",
+	  "body": [
+		 "always @(posedge clk or negedge rst_n)begin "
+		 "	if(!rst_n)begin" 
+		 "		 <= 0;"
+		 "	end "
+		 "	else if()begin "
+		 "		"
+		 "	end "
+		 "	else begin "
+		 "		"
+		 "	end "
+		 "end" 
+	  ],
+	  "description": "shixu*1"
+   }
+
+   "Shixu2": {
+	  "prefix": "Shixu2",
+	  "body": [
+		 "always @(posedge clk or negedge rst_n)begin "
+		 "	if(!rst_n)begin" 
+		 "		 <= 0;"
+		 "	end "
+		 "	else if()begin "
+		 "		"
+		 "	end "
+		 "	else if()begin "
+		 "		"
+		 "	end "
+		 "	else begin "
+		 "			"
+		 "	end "
+		 "end" 
+	  ],
+	  "description": "shixu*2"
+  }
+
+  "Zuhe": {
+	   "prefix": "Zuhe",
+	   "body": [
+		  "always @(*)begin "
+		  "	if()begin" 
+		  "	  = 0;"
+		  "	end "
+		  "	else if()begin "
+		  "		"
+		  "	end "
+		  "	else begin "
+		  "		"
+		  "	end "
+		  "end" 
+	   ],
+   "description": "Zuhe*3"
+	}
+
+	"Module": {
+	   "prefix": "Module",
+	   "body": [
+	   "module module_name( "
+	   "	input				clk		," 
+	   "	input				rst_n	,"
+	   "	input				din		,"
+	   "	input		[n:0]   din		,"
+	   "	input		[n:0]	din 	,"
+	   "	output	reg	[n:0]	dout	,"
+	   "	output	reg	[n:0]	dout	,"
+	   ");								 "
+	   "	//参数定义			 "
+	   "						"
+	   "	//中间信号定义		 "
+	   "	reg		[]	signal0;"
+	   "	reg		[]	signal1;"
+	   "	wire	[]	signal2;"
+	   "	wire	[]	signal3;"
+	   "						"
+	   "endmodule" 
+	   ],
+	   "description": "Module"
+   }
+
+   "Tb": {
+	   "prefix": "Tb",
+	   "body": [
+		  "`timescale 1ns/1ns"
+		  "				" 
+		  "module module_name_tb();"
+		  "//激励信号定义 "
+		  "reg				tb_clk  	;"
+		  "reg				tb_rst_n	;"
+		  "reg				tb_din0		;"
+		  "reg				tb_din1		;"
+		  "reg				tb_din2		;"
+		  "//输出信号定义	 "
+		  "wire	[n:0]		tb_dout0	;"
+		  "wire	[n:0]		tb_dout1    ;"
+		  "									      "
+		  "//时钟周期参数定义					        "
+		  "	parameter		CLOCK_CYCLE = 20;    "
+		  "									      "
+		  "module_name u_madule_name(			      "
+		  ".clk			(tb_clk			),			      "
+		  ".rst_n		(tb_rst_n		),			      "
+		  ".din0		(tb_din0		),			      "
+		  ".din1		(tb_din1		),			      "
+		  ".dout0		(tb_dout0		),			      "
+		  ".dout1		(tb_dout1		)			      "
+		  ");" 
+		  "//产生时钟							       		"
+		  "initial 		tb_clk = 1'b0;		       		"
+		  "always #(CLOCK_CYCLE/2) tb_clk = ~tb_clk;  		"
+		  "									       		"
+		  "//产生激励							       		"
+		  "initial  begin						       		"
+		  "	tb_rst_n = 1'b0;								"
+		  "	tb_din0 = 0;								"
+		  "	#(CLOCK_CYCLE*20);				            "
+		  "	tb_rst_n = 1'b1;							"
+		  "									       		"
+		  "								       			"
+		  "									       		"
+		  "end 									       	"
+		  "endmodule 									       	"
+	   ],
+	   "description": "shixu*1"
+	}
+
+	"Do": {
+	   "prefix": "Do",
+	   "body": [
+	   "vlib work"
+	   "vmap work work"
+	   " 									       "	
+	   "#编译testbench文件					       	"	
+	   "vlog    _tb.v"
+	   "#编译 	设计文件					       	 "
+	   "vlog ../rtl/  .v"	
+	   “vlog ../rtl/  .v"
+	   "vlog ../rtl/  .v"
+	   " 									       	"	
+	   "#指定仿真顶层 							     "	
+	   "vsim -novopt work. "
+	   "#添加信号到波形窗 							  "	
+	   "add wave -position insertpoint sim:/ztj_key_tb//*" 	
+	   ],
+   "description": "Do"
+	}
+
+	"Zhushi": {
+	   "prefix": "Zhushi",
+	   "body": [
+	   "/**************************************功能介绍***********************************"
+	   "Copyright:			"                                                                                 
+	   "Date     :			"                                                                                 
+	   "Author   :			"                                                                                 
+	   "Version  :			"
+	   "Description:		"
+	   "*********************************************************************************/"
+	   ],
+   "description": "Zhushi"
+	}
+}
+

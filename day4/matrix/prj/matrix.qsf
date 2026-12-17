@@ -1,0 +1,14 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY WS2812B
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name VERILOG_FILE ../rtl/WS2812B.v
+set_global_assignment -name SDC_FILE matrix.sdc
+set_location_assignment PIN_E1 -to clk
+set_location_assignment PIN_E15 -to rst_n
+set_location_assignment PIN_K6 -to MT_IN
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to clk
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to rst_n
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to MT_IN
+
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
