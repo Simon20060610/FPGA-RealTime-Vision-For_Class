@@ -18,6 +18,7 @@
 Windows，Quartus Lite 18.1，USB-BlasterII，EP4CE6F17C8。在包含 vision 的工程目录执行。--load 只下载到 FPGA 易失配置，断电失效。
 
 ```powershell
+python vision/build.py 14
 python vision/board.py 14 --load
 python vision/board.py 14
 python vision/board.py 14 --mode sobel
@@ -32,7 +33,7 @@ python vision/board.py 14 --mode keys
 
 - Day14 占用 2772/6272 个逻辑单元。图片逻辑分拍后当前约束下最差建立裕量 1.052 ns。未做外部引脚板级延迟全覆盖验证。
 - 首版能出图但 ID 为 0000。加入 SDA 弱上拉及显示流水线修改后连续三次下载均读到 5640。未单独隔离弱上拉的影响。
-- 按键模式采样 中，约 1.11 秒内 frames 从 134 到 168，bad 保持 1，under 保持 0。启动时观察到 1–2 个异常帧。JTAG 跨域抽样只看趋势，帧数、异常帧、读写组数均按 256 回卷，欠读帧按 8 回卷。bad 不统计主动跳过的帧。
+- 按键模式采样中，约 1.11 秒内 frames 从 134 到 168，bad 保持 1，under 保持 0。启动时观察到 1–2 个异常帧。JTAG 跨域抽样只看趋势，帧数、异常帧、读写组数均按 256 回卷，欠读帧按 8 回卷。bad 不统计主动跳过的帧。
 - VGA 为 1280×720，USB 采集卡以 640×480 抓取并缩为 320×240，缩略图比例与显示器不同。窗口输出中心相对当前坐标偏左上各一像素。
 - 在 vision 目录用 ModelSim 执行 `vsim -c -do run.do`，检查 PASS。测试包含按键去抖、场边界、纯红灰度、3×3 排列、Sobel 和高斯结果。实体键仍需人工按压验收。
 
