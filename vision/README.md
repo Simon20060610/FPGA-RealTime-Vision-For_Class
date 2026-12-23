@@ -37,4 +37,4 @@ python vision/board.py 14 --mode keys
 - 在 vision 目录用 ModelSim 执行 `vsim -c -do run.do`，检查 PASS。测试包含按键去抖、场边界、纯红灰度、3×3 排列、Sobel 和高斯结果。实体键仍需人工按压验收。
 
 
-采集画面和板测日志仅在本机归档。若 Quartus 18.1 无法识别特殊字符，请把工程复制到纯英文路径后编译。
+采集画面和板测日志仅在本机归档。Windows 下 build.py 和 board.py 遇到非 ASCII 路径时会通过 subst 临时映射空闲盘符，退出后解除。直接用 Quartus 18.1 图形界面时请使用纯英文路径。
