@@ -1,12 +1,14 @@
 # FPGA Real-Time Vision
 
+[Day5–14 实板操作、每日任务与实测记录](vision/README.md)
+
 ## Overview
 
 An FPGA-based real-time image acquisition and processing system developed as part of the Signal Processing Algorithm Comprehensive Practice at Chengdu University of Technology (CDUT).
 
 The project aims to implement a complete hardware-level image processing pipeline on the Cyclone IV FPGA platform, integrating camera acquisition, frame buffering, digital image processing, and VGA video output.
 
-## Planned Features
+## Features
 
 - OV5640 camera configuration via SCCB
 - Real-time image acquisition via DVP
@@ -17,7 +19,7 @@ The project aims to implement a complete hardware-level image processing pipelin
 - 3×3 sliding window and line buffering
 - Hardware-accelerated Sobel edge detection
 - Image thresholding and binarization
-- VGA output at 640×480 resolution
+- VGA output at 1280×720 resolution
 - Pipelined and parallel RTL architecture
 
 ## Hardware Platform
@@ -45,4 +47,4 @@ The project aims to implement a complete hardware-level image processing pipelin
 
 ## Project Status
 
-Under development.
+Day 9 and Day 14 verified on hardware. Run commands from the directory containing vision/.

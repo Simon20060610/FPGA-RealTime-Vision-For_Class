@@ -45,3 +45,29 @@ modelsim.ini
 *.tmp
 Thumbs.db
 Desktop.ini
+
+# Local captures, diagnostics and Quartus temporary files
+/vision/*.png
+/vision/*.log
+/day*/prj/*.log
+__pycache__/
+*.pyc
+.qsys_edit/
+# Local downloads and alternative classroom archives
+/*.zip
+/*.exe
+/final_code/
+/ov5640_480/
+/ov5640_720_check/
+/ov5640_video/
+/ov5640_video2/ip/sdram/*
+!/ov5640_video2/ip/sdram/synthesis/
+!/ov5640_video2/ip/sdram/sdram.cmp
+!/ov5640_video2/ip/sdram/sdram.qsys
+/ov5640_video2/ip/pll_debug/
+/ov5640_video2/prj/greybox_tmp/
+/ov5640_video2/prj/*.tcl
+/ov5640_video2/prj/*.qpf
+/ov5640_video2/prj/*.stp
+/ov5640_video2/rtl/img/
+/ov5640_video2/tb/
