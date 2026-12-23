@@ -1,41 +1,79 @@
-# OV5640 实验指南
+# OV5640 Lab Guide
 
-保留 Day1–4 和老师的 ov5640_video2。Day5–14 按课题分目录，共享工程2的引脚、PLL、配置表、采集、SDRAM 控制与 VGA 时序。每个 prj/top.qpf 使用相对路径，请保留仓库结构。
+[Project overview](../README.md) · [System top level](../day11/rtl/sys_top.v) · [Button controller](../day14/rtl/controls.v)
 
-- [Day5 VGA 时序与动态彩条](../day5/README.md)
-- [Day6 图片与字符](../day6/README.md)
-- [Day7 SCCB 与芯片识别](../day7/README.md)
-- [Day8 DVP 采集](../day8/README.md)
-- [Day9 SDRAM 读写校验](../day9/README.md)
-- [Day10 双 FIFO 与乒乓缓存](../day10/README.md)
-- [Day11 实时系统联调](../day11/README.md)
-- [Day12 灰度与滑动窗口](../day12/README.md)
-- [Day13 Sobel 与二值化](../day13/README.md)
-- [Day14 按键与综合验收](../day14/README.md)
+## Lab index
 
-## 操作
+Days 5–14 share the pin assignments, PLL, camera register table, capture logic, SDRAM controller, and VGA timing from the second classroom reference design. Keep the relative paths between projects intact. Individual lesson notes are in Chinese.
 
-Windows，Quartus Lite 18.1，USB-BlasterII，EP4CE6F17C8。在包含 vision 的工程目录执行。--load 只下载到 FPGA 易失配置，断电失效。
+- [Day 5 — VGA timing and moving color bars](../day5/README.md)
+- [Day 6 — Pixel art and character display](../day6/README.md)
+- [Day 7 — SCCB and sensor identification](../day7/README.md)
+- [Day 8 — DVP capture](../day8/README.md)
+- [Day 9 — SDRAM data integrity](../day9/README.md)
+- [Day 10 — Dual FIFOs and frame buffering](../day10/README.md)
+- [Day 11 — Live video integration](../day11/README.md)
+- [Day 12 — Grayscale and the sliding window](../day12/README.md)
+- [Day 13 — Sobel and binary thresholding](../day13/README.md)
+- [Day 14 — Button controls and system verification](../day14/README.md)
+
+## Build and program
+
+From the directory containing `vision/`, build the integrated design, program it over JTAG, and inspect the status samples.
 
 ```powershell
 python vision/build.py 14
 python vision/board.py 14 --load
 python vision/board.py 14
-python vision/board.py 14 --mode sobel
-python vision/board.py 14 --mode keys
 ```
 
-模式支持 raw、gray、binary、sobel、blur、bars、poster。指定模式会覆盖实体按键，keys 解除覆盖。KEY1 系统复位。本机保留老师原版 SOF 时可运行 `python vision/board.py base --load`。
+On Windows, the scripts temporarily map non-ASCII paths to an available drive letter using `subst`. When opening the project directly in Quartus 18.1, use an ASCII-only path.
 
-默认下载 Day14 并选择对应课程模式，Day9 使用独立自测。Day9 自测前需另行执行 `python vision/build.py 9`。如需单独编译某天，例如 `python vision/build.py 12` 后执行 `python vision/board.py 12 --own --load`。仅 Day9 和 Day14 的编译产物经过本轮板测。setup.py 会重建工程配置，adapt.py 会覆盖从老师工程派生的三个封装，日常编译无需执行。
+By default, the board script loads the Day 14 SOF for video labs and selects the requested lesson’s mode. To use a separately compiled lesson, run `python vision/build.py 12` followed by `python vision/board.py 12 --own --load`. Only the Day 9 and Day 14 builds were tested on hardware.
 
-## 实测记录
+The optional command `python vision/board.py base --load` requires the original classroom SOF on your machine. Routine builds do not require `setup.py` or `adapt.py`. These scripts regenerate project settings and overwrite three RTL wrappers, respectively.
 
-- Day14 占用 2772/6272 个逻辑单元。图片逻辑分拍后当前约束下最差建立裕量 1.052 ns。未做外部引脚板级延迟全覆盖验证。
-- 首版能出图但 ID 为 0000。加入 SDA 弱上拉及显示流水线修改后连续三次下载均读到 5640。未单独隔离弱上拉的影响。
-- 按键模式采样中，约 1.11 秒内 frames 从 134 到 168，bad 保持 1，under 保持 0。启动时观察到 1–2 个异常帧。JTAG 跨域抽样只看趋势，帧数、异常帧、读写组数均按 256 回卷，欠读帧按 8 回卷。bad 不统计主动跳过的帧。
-- VGA 为 1280×720，USB 采集卡以 640×480 抓取并缩为 320×240，缩略图比例与显示器不同。窗口输出中心相对当前坐标偏左上各一像素。
-- 在 vision 目录用 ModelSim 执行 `vsim -c -do run.do`，检查 PASS。测试包含按键去抖、场边界、纯红灰度、3×3 排列、Sobel 和高斯结果。实体键仍需人工按压验收。
+## Display controls
 
+Run `python vision/board.py 14 --mode gray` to select grayscale. Replace `gray` with `raw`, `binary`, `sobel`, `blur`, `bars`, or `poster` to try other outputs. **Use `--mode keys` to release the software override** before testing the buttons.
 
-采集画面和板测日志仅在本机归档。Windows 下 build.py 和 board.py 遇到非 ASCII 路径时会通过 subst 临时映射空闲盘符，退出后解除。直接用 Quartus 18.1 图形界面时请使用纯英文路径。
+| Button | Expected behavior |
+|---|---|
+| KEY1 | Reset the system |
+| KEY2 | Cycle through color, grayscale, binary, Sobel, and Gaussian modes |
+| KEY3 / KEY4 | Raise or lower the threshold by 8 |
+| KEY5 | Restore color mode and threshold 96 |
+
+Binary mode compares luminance with the threshold. Sobel mode compares gradient magnitude with twice the threshold. The first two rows and columns are black in windowed modes while the 3 × 3 neighborhood fills.
+
+## Reading board status
+
+| Field | Interpretation |
+|---|---|
+| `id` | Expected OV5640 identity is `5640`. |
+| `pll`, `cfg` | Clock lock and configuration sequence completion. Check the ID separately. |
+| `frames`, `bad` | Completed frames and frames with unexpected line lengths or row counts. Intentional frame skips are excluded from `bad`. |
+| `under` | Display frames with at least one FIFO underflow. |
+| `wr`, `rd` | Groups of 512 accepted writes or returned read words. |
+
+Compare several samples. These counters cross clock domains and indicate trends. The underflow counter wraps at 8, and the other activity counters wrap at 256. During one 1.11-second sample, `frames` advanced from 134 to 168, `bad` stayed at 1, and `under` stayed at 0. One or two malformed frames appeared at startup in repeated tests.
+
+## Standalone SDRAM test
+
+**This test overwrites 256 KiB of SDRAM and interrupts video.** Watch for increasing `passes` and zero `errors`. The final command reloads the previously built Day 14 design.
+
+```powershell
+python vision/build.py 9
+python vision/board.py 9 --load
+python vision/board.py 9
+python vision/board.py 14 --load
+```
+
+## Simulation and hardware results
+
+Run `vsim -c -do run.do` from `vision/` with ModelSim on your PATH. Look for `PASS controls gray window sobel blur`.
+
+- The tested Day 14 build used 2,772 of 6,272 logic elements. Worst setup slack was +1.052 ns under the project constraints. External board-level I/O delays were not fully characterized.
+- The first build produced video but returned ID `0000`. After enabling the SDA weak pull-up and revising the display pipeline, three downloads returned `5640`. The individual effect of the pull-up was not isolated.
+- The VGA output uses 1280 × 720 active pixels. The USB capture device recorded 640 × 480 images. Captures and board logs are archived locally.
+- Physical button testing and BMP import verification remain open.

@@ -1,14 +1,50 @@
-# FPGA Real-Time Vision · Simon 版
+# FPGA Real-Time Vision
 
-成都理工大学《信号处理算法综合实践》课程工程。Cyclone IV E 从 OV5640 采集 RGB565 视频，通过 SDRAM 乒乓缓存和 VGA 实时输出 **1280×720** 画面。图像处理在 FPGA 上完成，电脑用于编译、下载和读取状态。
+## Overview
 
-[上板指南与每日实验](vision/README.md) · [Day14 综合工程](day14/prj/top.qpf) · [系统顶层](day11/rtl/sys_top.v) · [工程2依赖](ov5640_video2/README.md)
+FPGA Real-Time Vision is a real-time image acquisition and processing system developed for the *Signal Processing Algorithm Comprehensive Practice* course at Chengdu University of Technology (CDUT).
 
-## 首次运行
+The Cyclone IV E FPGA captures RGB565 video from an OV5640 camera, buffers frames in external SDRAM, and drives a **1280 × 720 VGA display**. The FPGA processes every pixel in hardware. A host PC builds the design, programs the board, and reads diagnostic counters over JTAG.
 
-使用 EP4CE6F17C8 开发板、OV5640、USB-BlasterII 和 VGA 显示器或采集卡。Windows 上安装 Python 3 和 Quartus Prime Lite 18.1。脚本默认工具目录为 `C:/intelFPGA_lite/18.1/quartus/bin64`，其他安装位置请同步修改 [build.py](vision/build.py) 和 [board.py](vision/board.py)。
+[Hardware and software setup](#getting-started) · [Lab guide](vision/README.md) · [Day 14 Quartus project](day14/prj/top.qpf)
 
-在包含 `vision` 和 `day14` 的目录打开 PowerShell。使用 `main` 时先进入 `Simon’s_Version`，使用 `simon_branch` 时直接在仓库根目录执行。
+## Features
+
+- Configure the OV5640 over SCCB and read its chip ID.
+- Assemble two 8-bit DVP samples into each 16-bit RGB565 pixel.
+- Use asynchronous FIFOs to cross the camera, SDRAM, and display clock domains.
+- Alternate between two SDRAM frame buffers to keep the displayed frame separate from the frame being written.
+- Switch between live color, grayscale, binary thresholding, Sobel edges, and Gaussian smoothing at a frame boundary.
+- Inspect capture errors, FIFO underflows, and memory traffic over JTAG.
+
+### Video pipeline
+
+```text
+OV5640 → DVP capture → Write FIFO → SDRAM → Read FIFO → Pixel processing → VGA
+          Camera PCLK              100 MHz                75 MHz
+```
+
+The [SDRAM controller](ov5640_video2/rtl/sdram/sdram_ctrl.v) arbitrates reads and writes in groups of 512 words. On the display side, [two line buffers](day12/rtl/window.v) and pixel shift registers form a 3 × 3 grayscale window. The [filter stage](day13/rtl/edge_filter.v) computes the Sobel gradient magnitude approximation `|Gx| + |Gy|` and a Gaussian-weighted average. The [display pipeline](day11/rtl/view.v) aligns the selected result with VGA sync and blanking signals.
+
+## Hardware Platform
+
+| Component | Tested configuration |
+|---|---|
+| FPGA | Altera Cyclone IV E, EP4CE6F17C8 |
+| Camera | OV5640, 8-bit DVP, RGB565 |
+| External memory | 16-bit SDRAM |
+| Display | VGA, 1280 × 720 active pixels |
+| Programmer | USB-Blaster II over JTAG |
+
+## Development Environment
+
+The tested workflow uses Windows, Intel Quartus Prime Lite 18.1, Python 3, and Git. The RTL is written in Verilog HDL. ModelSim runs the SystemVerilog testbench.
+
+The [build](vision/build.py) and [programming](vision/board.py) scripts expect Quartus executables in `C:/intelFPGA_lite/18.1/quartus/bin64`. Update both paths if your installation differs.
+
+## Getting Started
+
+Run the following commands from the directory containing `vision/` and `day14/`. On `main`, first enter `Simon’s_Version`. On `simon_branch`, start at the repository root. Keep the directory structure intact because the daily projects share RTL and IP files.
 
 ```powershell
 python vision/build.py 14
@@ -16,37 +52,25 @@ python vision/board.py 14 --load
 python vision/board.py 14
 ```
 
-仓库不含 SOF。首次编译成功后，下载命令通过 JTAG 临时配置 FPGA，断电后需重新下载。正常情况下可看到彩色实时画面，终端显示 `id 5640`、`pll 1`、`cfg 1`，多次采样的 `frames` 持续变化。
+The first command builds the SOF programming file locally. The second loads it into volatile FPGA memory. Repeat the download after a power cycle. The third reads board status without reprogramming the FPGA.
 
-## 演示边缘检测
+Expect a live color image, `id 5640`, `pll 1`, `cfg 1`, and an advancing `frames` counter. To try edge detection and then return control to the physical buttons, run these commands in order.
 
 ```powershell
 python vision/board.py 14 --mode sobel
 python vision/board.py 14 --mode keys
 ```
 
-第一条命令显示轮廓，第二条交还按键控制。软件指定模式期间，KEY2 无法切换画面。
+## Project Objectives
 
-| 按键 | 功能 |
-|---|---|
-| KEY1 | 系统复位 |
-| KEY2 | 原图 → 灰度 → 二值化 → Sobel → 高斯平滑 → 原图 |
-| KEY3 / KEY4 | 阈值加 8 / 减 8，影响二值化和 Sobel |
-| KEY5 | 恢复原图和默认阈值 96 |
+- Implement camera acquisition, frame buffering, image processing, and video output in one FPGA design.
+- Use pipelining and parallel arithmetic to process a continuous pixel stream.
+- Verify the design through simulation, hardware diagnostics, and visual comparison of processing modes.
 
-## 从哪里读代码
+## Project Status
 
-| 数据流 | 关键实现 |
-|---|---|
-| 配置和采集 | [SCCB 读取芯片 ID](day7/rtl/id_reader.v) · [DVP 行宽与帧数监测](day8/rtl/health.v) |
-| 跨时钟域与帧缓存 | [双 FIFO 和 SDRAM 接口](day10/rtl/sdram_top.v) · [读写仲裁与换帧](ov5640_video2/rtl/sdram/sdram_ctrl.v) |
-| 显示与处理 | [模式和同步信号对齐](day11/rtl/view.v) · [灰度与滑动窗口](day12/rtl/window.v) · [Sobel 与高斯滤波](day13/rtl/edge_filter.v) |
-| 交互 | [按键消抖和场边界切换](day14/rtl/controls.v) |
+**The integrated Day 14 design and the standalone Day 9 SDRAM test have run on hardware.** The camera returned `0x5640` on three consecutive downloads. A short capture measured approximately 30 camera frames per second. All five live processing modes produced visible output.
 
-Day5–14 共享源文件和 IP，请保留目录结构。只复制 Day14 文件夹会缺少依赖。
+The SDRAM test completed 262 passes over 256 KiB with zero mismatches after a startup delay was added. ModelSim checks passed for button logic, grayscale conversion, window alignment, Sobel magnitude, and Gaussian smoothing.
 
-## 已验证范围
-
-- **Day14** 实板连续三次下载读到 `0x5640`，采集约 30 帧/秒。五种视频模式、动态彩条和字符山景均已抓图。采集卡保存的 640×480 图像只在本机归档。
-- **Day9** 独立 SDRAM 测试覆盖 256 KiB，记录到 262 轮零错字。测试会占用 SDRAM 并中断视频，结束后重新下载 Day14。
-- **ModelSim** 已验证按键逻辑、灰度、3×3 窗口、Sobel 和高斯计算。实体按键仍需逐键验收。Day6 山景由 RTL 生成，尚未验证 BMP 文件导入。
+Remaining checks include testing each physical button and verifying BMP import. The current poster is generated in RTL. See the [lab guide](vision/README.md) for test conditions and limitations.
