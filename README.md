@@ -1,25 +1,77 @@
-﻿# FPGA Real-Time Vision
+# FPGA Real-Time Vision
 
-成都理工大学《信号处理算法综合实践》课程仓库。项目使用 Cyclone IV FPGA 实现 OV5640 实时视频采集、SDRAM 帧缓存、图像处理和 VGA 显示。
+## Overview
 
-## 工程入口
+FPGA Real-Time Vision is a real-time image acquisition and processing system developed for the *Signal Processing Algorithm Comprehensive Practice* course at Chengdu University of Technology (CDUT).
 
-| 目录 | 内容 |
+The Cyclone IV E FPGA captures RGB565 video from an OV5640 camera, buffers frames in external SDRAM, and drives a **1280 × 720 VGA display**. The FPGA processes every pixel in hardware. A host PC builds the design, programs the board, and reads diagnostic counters over JTAG.
+
+[Hardware and software setup](#getting-started) · [Lab guide](Simon’s_Version/vision/README.md) · [Day 14 Quartus project](Simon’s_Version/day14/prj/top.qpf)
+
+## Features
+
+- Configure the OV5640 over SCCB and read its chip ID.
+- Assemble two 8-bit DVP samples into each 16-bit RGB565 pixel.
+- Use asynchronous FIFOs to cross the camera, SDRAM, and display clock domains.
+- Alternate between two SDRAM frame buffers to keep the displayed frame separate from the frame being written.
+- Switch between live color, grayscale, binary thresholding, Sobel edges, and Gaussian smoothing at a frame boundary.
+- Inspect capture errors, FIFO underflows, and memory traffic over JTAG.
+
+### Video pipeline
+
+```text
+OV5640 → DVP capture → Write FIFO → SDRAM → Read FIFO → Pixel processing → VGA
+          Camera PCLK              100 MHz                75 MHz
+```
+
+The [SDRAM controller](Simon’s_Version/ov5640_video2/rtl/sdram/sdram_ctrl.v) arbitrates reads and writes in groups of 512 words. On the display side, [two line buffers](Simon’s_Version/day12/rtl/window.v) and pixel shift registers form a 3 × 3 grayscale window. The [filter stage](Simon’s_Version/day13/rtl/edge_filter.v) computes the Sobel gradient magnitude approximation `|Gx| + |Gy|` and a Gaussian-weighted average. The [display pipeline](Simon’s_Version/day11/rtl/view.v) aligns the selected result with VGA sync and blanking signals.
+
+## Hardware Platform
+
+| Component | Tested configuration |
 |---|---|
-| [Simon’s_Version](Simon’s_Version/README.md) | 1280×720 实时视频系统、Sobel 边缘检测、灰度、二值化和高斯平滑 |
-| [实验与上板指南](Simon’s_Version/vision/README.md) | Day5–14 实验索引、编译下载、JTAG 状态解读和仿真 |
-| [day1](day1/) | 初始环境与驱动资料 |
+| FPGA | Altera Cyclone IV E, EP4CE6F17C8 |
+| Camera | OV5640, 8-bit DVP, RGB565 |
+| External memory | 16-bit SDRAM |
+| Display | VGA, 1280 × 720 active pixels |
+| Programmer | USB-Blaster II over JTAG |
 
-## 运行 Simon 版
+## Development Environment
 
-准备 EP4CE6F17C8 开发板、OV5640、USB-BlasterII 和 VGA 显示设备。使用 Windows、Python 3、Quartus Prime Lite 18.1。在仓库根目录执行以下 PowerShell 命令。
+The tested workflow uses Windows, Intel Quartus Prime Lite 18.1, Python 3, and Git. The RTL is written in Verilog HDL. ModelSim runs the SystemVerilog testbench.
+
+The [build](Simon’s_Version/vision/build.py) and [programming](Simon’s_Version/vision/board.py) scripts expect Quartus executables in `C:/intelFPGA_lite/18.1/quartus/bin64`. Update both paths if your installation differs.
+
+## Getting Started
+
+Open PowerShell at the root of the `main` branch. The first command enters the [Simon implementation](Simon’s_Version/README.md). Keep the directory structure intact because the daily projects share RTL and IP files.
 
 ```powershell
 Set-Location -LiteralPath "Simon’s_Version"
 python vision/build.py 14
 python vision/board.py 14 --load
+python vision/board.py 14
 ```
 
-首次运行需要编译生成 SOF。脚本会为含特殊字符的目录临时映射盘符，退出后解除映射。下载后默认显示彩色实时画面，运行 `python vision/board.py 14 --mode sobel` 可观察边缘，运行 `python vision/board.py 14 --mode keys` 可恢复按键控制。
+`build.py` generates the SOF programming file locally. `board.py 14 --load` loads it into volatile FPGA memory. Repeat the download after a power cycle. The final command reads board status without reprogramming the FPGA.
 
-Simon 版已完成 Day14 摄像头与图像处理实板验证，以及 Day9 独立 SDRAM 读写校验。具体测试范围和待验收项见[项目说明](Simon’s_Version/README.md)。
+Expect a live color image, `id 5640`, `pll 1`, `cfg 1`, and an advancing `frames` counter. To try edge detection and then return control to the physical buttons, run these commands in order.
+
+```powershell
+python vision/board.py 14 --mode sobel
+python vision/board.py 14 --mode keys
+```
+
+## Project Objectives
+
+- Implement camera acquisition, frame buffering, image processing, and video output in one FPGA design.
+- Use pipelining and parallel arithmetic to process a continuous pixel stream.
+- Verify the design through simulation, hardware diagnostics, and visual comparison of processing modes.
+
+## Project Status
+
+**The integrated Day 14 design and the standalone Day 9 SDRAM test have run on hardware.** The camera returned `0x5640` on three consecutive downloads. A short capture measured approximately 30 camera frames per second. All five live processing modes produced visible output.
+
+The SDRAM test completed 262 passes over 256 KiB with zero mismatches after a startup delay was added. ModelSim checks passed for button logic, grayscale conversion, window alignment, Sobel magnitude, and Gaussian smoothing.
+
+Remaining checks include testing each physical button and verifying BMP import. The current poster is generated in RTL. See the [lab guide](Simon’s_Version/vision/README.md) for test conditions and limitations.
