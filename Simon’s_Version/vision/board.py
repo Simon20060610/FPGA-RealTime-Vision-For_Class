@@ -1,6 +1,7 @@
 import argparse, subprocess, time, os
 from pathlib import Path
-os.chdir(Path(__file__).resolve().parent.parent)
+from paths import project_root
+os.chdir(project_root())
 q=Path('C:/intelFPGA_lite/18.1/quartus/bin64')
 modes=['raw','gray','binary','sobel','blur','bars','poster']
 p=argparse.ArgumentParser()
