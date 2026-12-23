@@ -27,7 +27,7 @@ python vision/board.py 14 --mode keys
 
 模式支持 raw、gray、binary、sobel、blur、bars、poster。指定模式会覆盖实体按键，keys 解除覆盖。KEY1 系统复位。本机保留老师原版 SOF 时可运行 `python vision/board.py base --load`。
 
-默认下载 Day14 并选择对应课程模式，Day9 使用独立自测。首次克隆不含 SOF，请先执行 `python vision/build.py 9 14`。如需单独编译某天，例如 `python vision/build.py 12` 后执行 `python vision/board.py 12 --own --load`。仅 Day9 和 Day14 的编译产物经过本轮板测。setup.py 会重建工程配置，adapt.py 会覆盖从老师工程派生的三个封装，日常编译无需执行。
+默认下载 Day14 并选择对应课程模式，Day9 使用独立自测。Day9 自测前需另行执行 `python vision/build.py 9`。如需单独编译某天，例如 `python vision/build.py 12` 后执行 `python vision/board.py 12 --own --load`。仅 Day9 和 Day14 的编译产物经过本轮板测。setup.py 会重建工程配置，adapt.py 会覆盖从老师工程派生的三个封装，日常编译无需执行。
 
 ## 实测记录
 
