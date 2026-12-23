@@ -1,0 +1,73 @@
+# Quartus build databases, reports and programming files
+db/
+incremental_db/
+output_files/
+*.qws
+*.qdf
+*.rpt
+*.summary
+*.smsg
+*.qmsg
+*.sof
+*.pof
+*.jic
+*.rbf
+
+# NativeLink simulation output
+**/simulation/modelsim/*.vo
+**/simulation/modelsim/*.sdo
+**/simulation/modelsim/*.sft
+**/simulation/modelsim/*_modelsim.xrf
+
+# ModelSim libraries, waveforms and local settings
+work/
+rtl_work/
+gate_work/
+*.wlf
+*.wlf.*
+*.vcd
+transcript
+msim_transcript
+vsim_stacktrace.vstf
+modelsim.ini
+
+# Day1 check library also contains Verilog sources
+/day1/day1_test/check_led_lib/_info
+/day1/day1_test/check_led_lib/_lib*
+/day1/day1_test/check_led_lib/_vmake
+/day1/day1_test/check_led_lib/*.log
+
+# Local editor settings and temporary files
+.vscode/*
+!.vscode/tasks.json
+*.bak
+*.orig
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# Local captures, diagnostics and Quartus temporary files
+/vision/*.png
+/vision/*.log
+/day*/prj/*.log
+__pycache__/
+*.pyc
+.qsys_edit/
+# Local downloads and alternative classroom archives
+/*.zip
+/*.exe
+/final_code/
+/ov5640_480/
+/ov5640_720_check/
+/ov5640_video/
+/ov5640_video2/ip/sdram/*
+!/ov5640_video2/ip/sdram/synthesis/
+!/ov5640_video2/ip/sdram/sdram.cmp
+!/ov5640_video2/ip/sdram/sdram.qsys
+/ov5640_video2/ip/pll_debug/
+/ov5640_video2/prj/greybox_tmp/
+/ov5640_video2/prj/*.tcl
+/ov5640_video2/prj/*.qpf
+/ov5640_video2/prj/*.stp
+/ov5640_video2/rtl/img/
+/ov5640_video2/tb/
