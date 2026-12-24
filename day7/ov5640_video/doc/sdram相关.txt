@@ -1,0 +1,3 @@
+数据流向
+写 capture传入到wrfifo写侧 ->  读侧给到sdram_ip -> sdram_ip 写数据到sdram里面
+读 ： sdram_ip 读数据出来  -> sdram_ip写数据到rd_fifo的写侧 -> vga接口从 读fifo 读侧读取数据出去

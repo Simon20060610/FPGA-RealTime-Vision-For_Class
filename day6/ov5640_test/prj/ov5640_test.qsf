@@ -1,0 +1,122 @@
+# ============================================================================
+# Quartus Prime Project Settings for ov5640_test (AWC_C4MB / EP4CE6F17C8)
+# ============================================================================
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY ov5640_test_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.1.0
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 256
+set_global_assignment -name DEVICE_FILTER_SPEED_GRADE 8
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+
+# IO 常规设置 (与 AWC_C4MB_PIN.tcl 一致)
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED"
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA0_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA1_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_FLASH_NCE_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DCLK_AFTER_CONFIGURATION "USE AS REGULAR IO"
+
+# 设计源文件
+set_global_assignment -name VERILOG_FILE ../ip/pll_cam/pll_cam.v
+set_global_assignment -name VERILOG_FILE ../rtl/ov5640/iic_intf.v
+set_global_assignment -name VERILOG_FILE ../rtl/ov5640/capture.v
+set_global_assignment -name VERILOG_FILE ../rtl/test/ov5640_init_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/test/ov5640_monitor.v
+set_global_assignment -name VERILOG_FILE ../rtl/test/seg_hex_driver.v
+set_global_assignment -name VERILOG_FILE ../rtl/test/vga_preview.v
+set_global_assignment -name VERILOG_FILE ../rtl/test/ov5640_test_top.v
+set_global_assignment -name SDC_FILE ov5640_test.sdc
+
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+
+# ----------------------------------------------------------------------------
+# 引脚分配 (来自 AWC_C4 DVK 用户手册 & AWC_C4MB_PIN.tcl)
+# ----------------------------------------------------------------------------
+# 时钟 & 复位 (KEY1)
+set_location_assignment PIN_E1 -to clk
+set_location_assignment PIN_E15 -to rst_n
+
+# 滑动开关 SW1~SW5 (拨上=0, 拨下=1)
+set_location_assignment PIN_M9 -to sw[0]
+set_location_assignment PIN_N12 -to sw[1]
+set_location_assignment PIN_N9 -to sw[2]
+set_location_assignment PIN_P14 -to sw[3]
+set_location_assignment PIN_P11 -to sw[4]
+
+# OV5640 摄像头接口 J5
+set_location_assignment PIN_C6 -to cmos_scl
+set_location_assignment PIN_D6 -to cmos_sda
+set_location_assignment PIN_D5 -to cmos_pclk
+set_location_assignment PIN_D3 -to cmos_xclk
+set_location_assignment PIN_F1 -to cmos_resetb
+set_location_assignment PIN_F6 -to cmos_vsync
+set_location_assignment PIN_D1 -to cmos_href
+set_location_assignment PIN_G2 -to cmos_pwdn
+set_location_assignment PIN_F5 -to cmos_din[0]
+set_location_assignment PIN_G5 -to cmos_din[1]
+set_location_assignment PIN_D4 -to cmos_din[2]
+set_location_assignment PIN_M1 -to cmos_din[3]
+set_location_assignment PIN_F3 -to cmos_din[4]
+set_location_assignment PIN_F2 -to cmos_din[5]
+set_location_assignment PIN_E5 -to cmos_din[6]
+set_location_assignment PIN_C3 -to cmos_din[7]
+
+# SCCB 弱上拉保护
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to cmos_scl
+set_instance_assignment -name WEAK_PULL_UP_RESISTOR ON -to cmos_sda
+
+# LED0~LED3 (高电平亮)
+set_location_assignment PIN_G15 -to led[0]
+set_location_assignment PIN_F16 -to led[1]
+set_location_assignment PIN_F15 -to led[2]
+set_location_assignment PIN_D16 -to led[3]
+
+# 6位共阳极七段数码管 (低有效, sel[0]=最左S1 .. sel[5]=最右S6)
+set_location_assignment PIN_A4 -to sel[0]
+set_location_assignment PIN_B4 -to sel[1]
+set_location_assignment PIN_A3 -to sel[2]
+set_location_assignment PIN_B3 -to sel[3]
+set_location_assignment PIN_A2 -to sel[4]
+set_location_assignment PIN_B1 -to sel[5]
+
+set_location_assignment PIN_B7 -to dig[0]
+set_location_assignment PIN_A8 -to dig[1]
+set_location_assignment PIN_A6 -to dig[2]
+set_location_assignment PIN_B5 -to dig[3]
+set_location_assignment PIN_B6 -to dig[4]
+set_location_assignment PIN_A7 -to dig[5]
+set_location_assignment PIN_B8 -to dig[6]
+set_location_assignment PIN_A5 -to dig[7]
+
+# VGA 接口 J4 (RGB565)
+set_location_assignment PIN_C16 -to vga_hsync
+set_location_assignment PIN_D15 -to vga_vsync
+set_location_assignment PIN_C15 -to vga_rgb[0]
+set_location_assignment PIN_B16 -to vga_rgb[1]
+set_location_assignment PIN_A15 -to vga_rgb[2]
+set_location_assignment PIN_B14 -to vga_rgb[3]
+set_location_assignment PIN_A14 -to vga_rgb[4]
+set_location_assignment PIN_B13 -to vga_rgb[5]
+set_location_assignment PIN_A13 -to vga_rgb[6]
+set_location_assignment PIN_B12 -to vga_rgb[7]
+set_location_assignment PIN_A12 -to vga_rgb[8]
+set_location_assignment PIN_B11 -to vga_rgb[9]
+set_location_assignment PIN_A11 -to vga_rgb[10]
+set_location_assignment PIN_B10 -to vga_rgb[11]
+set_location_assignment PIN_A10 -to vga_rgb[12]
+set_location_assignment PIN_B9 -to vga_rgb[13]
+set_location_assignment PIN_A9 -to vga_rgb[14]
+set_location_assignment PIN_C8 -to vga_rgb[15]
+
+
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

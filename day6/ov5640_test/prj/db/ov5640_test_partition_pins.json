@@ -1,0 +1,245 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "cmos_xclk",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_resetb",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_pwdn",
+					"strict" : false
+				},
+				{
+					"name" : "led[0]",
+					"strict" : false
+				},
+				{
+					"name" : "led[1]",
+					"strict" : false
+				},
+				{
+					"name" : "led[2]",
+					"strict" : false
+				},
+				{
+					"name" : "led[3]",
+					"strict" : false
+				},
+				{
+					"name" : "sel[0]",
+					"strict" : false
+				},
+				{
+					"name" : "sel[1]",
+					"strict" : false
+				},
+				{
+					"name" : "sel[2]",
+					"strict" : false
+				},
+				{
+					"name" : "sel[3]",
+					"strict" : false
+				},
+				{
+					"name" : "sel[4]",
+					"strict" : false
+				},
+				{
+					"name" : "sel[5]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[0]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[1]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[2]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[3]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[4]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[5]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[6]",
+					"strict" : false
+				},
+				{
+					"name" : "dig[7]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_hsync",
+					"strict" : false
+				},
+				{
+					"name" : "vga_vsync",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[0]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[1]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[2]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[3]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[4]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[5]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[6]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[7]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[8]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[9]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[10]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[11]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[12]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[13]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[14]",
+					"strict" : false
+				},
+				{
+					"name" : "vga_rgb[15]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_scl",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_sda",
+					"strict" : false
+				},
+				{
+					"name" : "sw[4]",
+					"strict" : false
+				},
+				{
+					"name" : "sw[3]",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				},
+				{
+					"name" : "sw[2]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_pclk",
+					"strict" : false
+				},
+				{
+					"name" : "sw[0]",
+					"strict" : false
+				},
+				{
+					"name" : "sw[1]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_href",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_vsync",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[4]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[3]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[0]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[1]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[2]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[6]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[7]",
+					"strict" : false
+				},
+				{
+					"name" : "cmos_din[5]",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

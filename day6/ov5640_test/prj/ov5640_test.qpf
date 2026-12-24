@@ -1,0 +1,4 @@
+QUARTUS_VERSION = "18.1"
+DATE = "22:25:00  December 21, 2026"
+
+PROJECT_REVISION = "ov5640_test"

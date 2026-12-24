@@ -1,0 +1,48 @@
+# vsim -c -L altera_mf_ver ov5640_test_tb -do "run -all; quit -f" 
+# Start time: 22:51:19 on Dec 21,2026
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.ov5640_test_tb
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.ov5640_test_top
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.pll_cam
+# Loading altera_mf_ver.altpll
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.pll_iobuf
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.ov5640_init_ctrl
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.iic_intf
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.capture
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.ov5640_monitor
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.seg_hex_driver
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_ov5640_test.vga_preview
+# Loading altera_mf_ver.MF_cycloneiii_pll
+# Loading altera_mf_ver.cda_m_cntr
+# Loading altera_mf_ver.cda_n_cntr
+# Loading altera_mf_ver.cda_scale_cntr
+# run -all
+#  Note : Cyclone IV E PLL was reset
+# Time: 0  Instance: ov5640_test_tb.dut.u_pll_cam.altpll_component.cycloneiii_pll.pll3
+#  Note : Cyclone IV E PLL locked to incoming clock
+# Time: 290000  Instance: ov5640_test_tb.dut.u_pll_cam.altpll_component.cycloneiii_pll.pll3
+# [PASS] PLL locked at 290000
+# [INFO] cfg_done=1 at 4022710000 | chip_id=0x5640 | id_ok=1 | ack_err=0 | wr_regs=252 | bad_txns=0 | led[0]=1
+# [INFO] first_wr: 0x3103=0x11 | last_wr: 0x4740=0x20
+# [PASS] Stage 1 & 2: SCCB ID=0x5640 & 252-reg init exact match!
+#  Note : Cyclone IV E PLL was reset
+# Time: 4022710000  Instance: ov5640_test_tb.dut.u_pll_cam.altpll_component.cycloneiii_pll.pll3
+#  Note : Cyclone IV E PLL locked to incoming clock
+# Time: 4022970000  Instance: ov5640_test_tb.dut.u_pll_cam.altpll_component.cycloneiii_pll.pll3
+# [INFO] Bus scan mode: found=1 | first_addr=0x78 | led[0]=1
+# [PASS] Bus scan found OV5640 at 0x78!
+#  Note : Cyclone IV E PLL was reset
+# Time: 4645750000  Instance: ov5640_test_tb.dut.u_pll_cam.altpll_component.cycloneiii_pll.pll3
+#  Note : Cyclone IV E PLL locked to incoming clock
+# Time: 4646010000  Instance: ov5640_test_tb.dut.u_pll_cam.altpll_component.cycloneiii_pll.pll3
+# [INFO] ColorBar mode: wr_regs=254 | colorbar_0x503D_80=1 | last=0x4741:0x00 | ack_err=0
+# [PASS] ColorBar mode: 254 regs (incl 0x503D=0x80) clean!
+# [INFO] DVP quick check: vld_cnt=5120 (expected 5120) | meas_h_px=1280 | meas_v_lines=4
+# [INFO] VGA FB row0: fb[0]=0xe0(E0) fb[40]=0x1c(1C) fb[80]=0x03(03) fb[120]=0xff(FF)
+# ============================================================
+#   ALL OV5640 SELF-TEST CHECKS PASSED!
+# ============================================================
+# ** Note: $finish    : ov5640_test_tb.v(376)
+#    Time: 8826572 ns  Iteration: 0  Instance: /ov5640_test_tb
+# End time: 22:52:28 on Dec 21,2026, Elapsed time: 0:01:09
+# Errors: 0, Warnings: 0

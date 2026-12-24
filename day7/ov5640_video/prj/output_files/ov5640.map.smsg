@@ -1,0 +1,2 @@
+Info (10281): Verilog HDL Declaration information at iic_intf.v(9): object "wr_data" differs only in case from object "WR_DATA" in the same scope File: D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day7/ov5640_video/rtl/ov5640/iic_intf.v Line: 9
+Info (10281): Verilog HDL Declaration information at iic_intf.v(10): object "rd_data" differs only in case from object "RD_DATA" in the same scope File: D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day7/ov5640_video/rtl/ov5640/iic_intf.v Line: 10
