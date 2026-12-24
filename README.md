@@ -1,5 +1,14 @@
 # FPGA Real-Time Vision
 
+## Repository guide
+
+| Contributor | Projects and resources |
+|---|---|
+| [Simon20060610](Simon’s_Version/README.md) | [Lab guide](Simon’s_Version/vision/README.md) and [Day 14 Quartus project](Simon’s_Version/day14/prj/top.qpf) |
+| [fangshengmaocontact](fangshengmaocontact/) | [SmartVision Guard](fangshengmaocontact/final_prj/README.md), [Quartus project](fangshengmaocontact/final_prj/prj/smart_vision_guard.qpf), [Day 1 setup](fangshengmaocontact/day1/), Days 5–9 and [course documents](fangshengmaocontact/docs/) |
+
+The overview and build instructions below cover Simon’s implementation.
+
 ## Overview
 
 FPGA Real-Time Vision is a real-time image acquisition and processing system developed for the *Signal Processing Algorithm Comprehensive Practice* course at Chengdu University of Technology (CDUT).

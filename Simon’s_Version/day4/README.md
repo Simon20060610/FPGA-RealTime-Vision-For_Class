@@ -34,7 +34,7 @@ vsim -c -do "do check.do"
 
 ## Quartus 与开发板
 
-用 Quartus Prime Lite 18.1 打开 [top.qpf](prj/top.qpf)，选择 Processing → Start Compilation。目标为 AWC_C4 DVK 的 EP4CE6F17C8。时钟 E1、低有效复位 E15 沿用 day3，数码管引脚来自项目根目录《AWC_C4 DVK 用户手册》第 17 页表 3-12-1。
+用 Quartus Prime Lite 18.1 打开 [top.qpf](prj/top.qpf)，选择 Processing → Start Compilation。目标为 AWC_C4 DVK 的 EP4CE6F17C8。时钟 E1、低有效复位 E15 沿用 day3，数码管引脚来自[AWC_C4 DVK 用户手册](../../fangshengmaocontact/docs/AWC_C4%20DVK用户手册.pdf)第 17 页表 3-12-1。
 
 | 信号（从下标 0 开始） | 引脚 |
 | --- | --- |

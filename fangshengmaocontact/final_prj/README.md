@@ -89,6 +89,9 @@ OV5640 (1280×720 RGB565, 84MHz)
 开发板 Type-C 供电下载线内置 **CP2102 USB 转串口**，FPGA 已通过 `PIN_G1` 以 `115200 8N1` 实时上报系统状态与 8×8 空间雷达热力图。直接运行（Windows 零第三方库依赖）：
 
 ```powershell
+# 从仓库根目录进入工程所在目录
+Set-Location .\fangshengmaocontact
+
 # 1. 连接开发板实时监控（自动识别 COM 口）
 python final_prj\pc_dashboard\dashboard.py
 

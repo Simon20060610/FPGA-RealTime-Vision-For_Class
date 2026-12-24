@@ -17,7 +17,7 @@ from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.enum.shapes import MSO_SHAPE
 
-BASE = r"d:\05_Prj\haiyunFPGA\FPGA-RealTime-Vision-For_Class\final_prj"
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VDIR = os.path.join(BASE, "视频效果")
 OUT_DIR = os.path.join(BASE, "答辩材料")
 ASSET_DIR = os.path.join(OUT_DIR, "assets")
