@@ -1,0 +1,173 @@
+------------------------------------------------------------
+Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'cmos_pclk'
+Slack : -3.293
+TNS   : -197.222
+
+Type  : Slow 1200mV 85C Model Setup 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 1.525
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 6.731
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Setup 'sys_clk'
+Slack : 8.949
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.425
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.433
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'sys_clk'
+Slack : 0.452
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'cmos_pclk'
+Slack : 0.485
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 4.869
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 1.150
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'cmos_pclk'
+Slack : -3.201
+TNS   : -206.469
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 4.695
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 6.357
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'sys_clk'
+Slack : 9.740
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'cmos_pclk'
+Slack : -3.043
+TNS   : -180.476
+
+Type  : Slow 1200mV 0C Model Setup 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 1.951
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 7.089
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Setup 'sys_clk'
+Slack : 9.492
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.383
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.400
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'sys_clk'
+Slack : 0.401
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'cmos_pclk'
+Slack : 0.430
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 5.089
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 1.055
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'cmos_pclk'
+Slack : -3.201
+TNS   : -206.540
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 4.669
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 6.336
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'sys_clk'
+Slack : 9.751
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'cmos_pclk'
+Slack : -1.188
+TNS   : -35.159
+
+Type  : Fast 1200mV 0C Model Setup 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 6.193
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 10.463
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Setup 'sys_clk'
+Slack : 15.134
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.146
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'cmos_pclk'
+Slack : 0.174
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 0.178
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'sys_clk'
+Slack : 0.186
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 7.618
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 0.489
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'cmos_pclk'
+Slack : -3.000
+TNS   : -180.993
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'pll_1_inst|altpll_component|auto_generated|pll1|clk[1]'
+Slack : 4.734
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'pll_1_inst|altpll_component|auto_generated|pll1|clk[3]'
+Slack : 6.402
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'sys_clk'
+Slack : 9.262
+TNS   : 0.000
+
+------------------------------------------------------------

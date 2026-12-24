@@ -1,0 +1,188 @@
+# ============================================================================
+# Quartus Prime Project Settings — SmartVision Guard (AWC_C4MB / EP4CE6F17C8)
+# ============================================================================
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE6F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY sys_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 18.1.0
+set_global_assignment -name LAST_QUARTUS_VERSION "18.1.0 Lite Edition"
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name DEVICE_FILTER_PIN_COUNT 256
+set_global_assignment -name DEVICE_FILTER_SPEED_GRADE 8
+set_global_assignment -name ERROR_CHECK_FREQUENCY_DIVISOR 1
+set_global_assignment -name NOMINAL_CORE_SUPPLY_VOLTAGE 1.2V
+set_global_assignment -name EDA_SIMULATION_TOOL "ModelSim-Altera (Verilog)"
+set_global_assignment -name EDA_TIME_SCALE "1 ps" -section_id eda_simulation
+set_global_assignment -name EDA_OUTPUT_DATA_FORMAT "VERILOG HDL" -section_id eda_simulation
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_WEAK_PULLUP "AS INPUT TRI-STATED"
+set_global_assignment -name STRATIX_DEVICE_IO_STANDARD "3.3-V LVTTL"
+set_global_assignment -name CYCLONEII_RESERVE_NCEO_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA0_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DATA1_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_FLASH_NCE_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name RESERVE_DCLK_AFTER_CONFIGURATION "USE AS REGULAR IO"
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 4
+set_global_assignment -name POWER_PRESET_COOLING_SOLUTION "23 MM HEAT SINK WITH 200 LFPM AIRFLOW"
+set_global_assignment -name POWER_BOARD_THERMAL_MODEL "NONE (CONSERVATIVE)"
+
+# ---- Clock & Reset ----
+set_location_assignment PIN_E1  -to sys_clk
+set_location_assignment PIN_E15 -to sys_rst_n
+
+# ---- Keys (KEY2..KEY5, active-low) ----
+set_location_assignment PIN_E16 -to key_in_n[0]
+set_location_assignment PIN_M15 -to key_in_n[1]
+set_location_assignment PIN_M16 -to key_in_n[2]
+set_location_assignment PIN_F8  -to key_in_n[3]
+
+# ---- Slide Switches (SW1..SW6, UP=0, DOWN=1) ----
+set_location_assignment PIN_M9  -to sw_in[0]
+set_location_assignment PIN_N12 -to sw_in[1]
+set_location_assignment PIN_N9  -to sw_in[2]
+set_location_assignment PIN_P14 -to sw_in[3]
+set_location_assignment PIN_P11 -to sw_in[4]
+set_location_assignment PIN_P6  -to sw_in[5]
+
+# ---- 4 LEDs (active-high) ----
+set_location_assignment PIN_G15 -to led[0]
+set_location_assignment PIN_F16 -to led[1]
+set_location_assignment PIN_F15 -to led[2]
+set_location_assignment PIN_D16 -to led[3]
+
+# ---- 8x8 WS2812B & Buzzer & UART ----
+set_location_assignment PIN_K6  -to ws2812_din
+set_location_assignment PIN_J1  -to buzzer
+set_location_assignment PIN_G1  -to uart_txd
+
+# ---- 6-Digit 7-Segment Display (S1=sel[0]..S6=sel[5], dig[7:0]={DP,G..A}) ----
+set_location_assignment PIN_A4  -to seg_sel[0]
+set_location_assignment PIN_B4  -to seg_sel[1]
+set_location_assignment PIN_B3  -to seg_sel[2]
+set_location_assignment PIN_A3  -to seg_sel[3]
+set_location_assignment PIN_A2  -to seg_sel[4]
+set_location_assignment PIN_B1  -to seg_sel[5]
+set_location_assignment PIN_B7  -to seg_dig[0]
+set_location_assignment PIN_A8  -to seg_dig[1]
+set_location_assignment PIN_A6  -to seg_dig[2]
+set_location_assignment PIN_B5  -to seg_dig[3]
+set_location_assignment PIN_B6  -to seg_dig[4]
+set_location_assignment PIN_A7  -to seg_dig[5]
+set_location_assignment PIN_B8  -to seg_dig[6]
+set_location_assignment PIN_A5  -to seg_dig[7]
+
+# ---- OV5640 Camera ----
+set_location_assignment PIN_C6  -to cmos_scl
+set_location_assignment PIN_D6  -to cmos_sda
+set_location_assignment PIN_D5  -to cmos_pclk
+set_location_assignment PIN_D3  -to cmos_xclk
+set_location_assignment PIN_F1  -to cmos_resetb
+set_location_assignment PIN_F6  -to cmos_vsync
+set_location_assignment PIN_D1  -to cmos_href
+set_location_assignment PIN_G2  -to cmos_pwdn
+set_location_assignment PIN_F5  -to cmos_din[0]
+set_location_assignment PIN_G5  -to cmos_din[1]
+set_location_assignment PIN_D4  -to cmos_din[2]
+set_location_assignment PIN_M1  -to cmos_din[3]
+set_location_assignment PIN_F3  -to cmos_din[4]
+set_location_assignment PIN_F2  -to cmos_din[5]
+set_location_assignment PIN_E5  -to cmos_din[6]
+set_location_assignment PIN_C3  -to cmos_din[7]
+
+# ---- VGA 16-bit RGB565 ----
+set_location_assignment PIN_C16 -to vga_hsync
+set_location_assignment PIN_D15 -to vga_vsync
+set_location_assignment PIN_C15 -to vga_rgb[0]
+set_location_assignment PIN_B16 -to vga_rgb[1]
+set_location_assignment PIN_A15 -to vga_rgb[2]
+set_location_assignment PIN_B14 -to vga_rgb[3]
+set_location_assignment PIN_A14 -to vga_rgb[4]
+set_location_assignment PIN_B13 -to vga_rgb[5]
+set_location_assignment PIN_A13 -to vga_rgb[6]
+set_location_assignment PIN_B12 -to vga_rgb[7]
+set_location_assignment PIN_A12 -to vga_rgb[8]
+set_location_assignment PIN_B11 -to vga_rgb[9]
+set_location_assignment PIN_A11 -to vga_rgb[10]
+set_location_assignment PIN_B10 -to vga_rgb[11]
+set_location_assignment PIN_A10 -to vga_rgb[12]
+set_location_assignment PIN_B9  -to vga_rgb[13]
+set_location_assignment PIN_A9  -to vga_rgb[14]
+set_location_assignment PIN_C8  -to vga_rgb[15]
+
+# ---- SDRAM ----
+set_location_assignment PIN_T8  -to mem_addr[0]
+set_location_assignment PIN_P9  -to mem_addr[1]
+set_location_assignment PIN_T9  -to mem_addr[2]
+set_location_assignment PIN_R9  -to mem_addr[3]
+set_location_assignment PIN_L16 -to mem_addr[4]
+set_location_assignment PIN_L15 -to mem_addr[5]
+set_location_assignment PIN_N16 -to mem_addr[6]
+set_location_assignment PIN_N15 -to mem_addr[7]
+set_location_assignment PIN_P16 -to mem_addr[8]
+set_location_assignment PIN_P15 -to mem_addr[9]
+set_location_assignment PIN_R8  -to mem_addr[10]
+set_location_assignment PIN_R16 -to mem_addr[11]
+set_location_assignment PIN_T15 -to mem_addr[12]
+set_location_assignment PIN_R4  -to mem_clk
+set_location_assignment PIN_R7  -to mem_ba[0]
+set_location_assignment PIN_T7  -to mem_ba[1]
+set_location_assignment PIN_T5  -to mem_cas_n
+set_location_assignment PIN_R14 -to mem_cke
+set_location_assignment PIN_R6  -to mem_ras_n
+set_location_assignment PIN_N1  -to mem_we_n
+set_location_assignment PIN_T6  -to mem_cs_n
+set_location_assignment PIN_R5  -to mem_dq[0]
+set_location_assignment PIN_T4  -to mem_dq[1]
+set_location_assignment PIN_T3  -to mem_dq[2]
+set_location_assignment PIN_R3  -to mem_dq[3]
+set_location_assignment PIN_T2  -to mem_dq[4]
+set_location_assignment PIN_R1  -to mem_dq[5]
+set_location_assignment PIN_P2  -to mem_dq[6]
+set_location_assignment PIN_P1  -to mem_dq[7]
+set_location_assignment PIN_R13 -to mem_dq[8]
+set_location_assignment PIN_T13 -to mem_dq[9]
+set_location_assignment PIN_R12 -to mem_dq[10]
+set_location_assignment PIN_T12 -to mem_dq[11]
+set_location_assignment PIN_T10 -to mem_dq[12]
+set_location_assignment PIN_R10 -to mem_dq[13]
+set_location_assignment PIN_T11 -to mem_dq[14]
+set_location_assignment PIN_R11 -to mem_dq[15]
+set_location_assignment PIN_N2  -to mem_dqm[0]
+set_location_assignment PIN_T14 -to mem_dqm[1]
+
+# ---- Source Files & IPs ----
+set_global_assignment -name VERILOG_FILE ../rtl/param.v
+set_global_assignment -name VERILOG_FILE ../rtl/sys_top.v
+set_global_assignment -name VERILOG_FILE ../rtl/vga_driver.v
+set_global_assignment -name VERILOG_FILE ../rtl/vga_hud_osd.v
+set_global_assignment -name VERILOG_FILE ../rtl/ov5640/iic_intf.v
+set_global_assignment -name VERILOG_FILE ../rtl/ov5640/cfg_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/ov5640/cfg_top.v
+set_global_assignment -name VERILOG_FILE ../rtl/ov5640/cmos_capture.v
+set_global_assignment -name VERILOG_FILE ../rtl/sdram/sdram_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/sdram/sdram_top.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/line_buf_3x3.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/rgb565_gray.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/gauss_sharpen_3x3.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/adaptive_bin.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/sobel_gray_3x3.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/morph_3x3.v
+set_global_assignment -name VERILOG_FILE ../rtl/img/img_process_top.v
+set_global_assignment -name VERILOG_FILE ../rtl/app/key_sw_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/app/grid_intrusion_detector.v
+set_global_assignment -name VERILOG_FILE ../rtl/app/sys_fsm_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/periph/beep_ctrl.v
+set_global_assignment -name VERILOG_FILE ../rtl/periph/ws2812_radar.v
+set_global_assignment -name VERILOG_FILE ../rtl/periph/seg_hex_driver.v
+set_global_assignment -name VERILOG_FILE ../rtl/periph/uart_telemetry.v
+set_global_assignment -name QIP_FILE ../ip/pll_1/pll_1.qip
+set_global_assignment -name QIP_FILE ../ip/sdram/synthesis/sdram.qip
+set_global_assignment -name QIP_FILE ../ip/wr_fifo/wr_fifo.qip
+set_global_assignment -name QIP_FILE ../ip/rd_fifo/rd_fifo.qip
+set_global_assignment -name SDC_FILE smart_vision_guard.sdc
+
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

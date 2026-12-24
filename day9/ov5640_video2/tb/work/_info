@@ -1,0 +1,130 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/intelfpga/18.1/code/ov5640_video/tb
+vcapture
+Z1 !s110 1797844783
+!i10b 1
+!s100 z:QZ[2[Eld6hEUSegcLSh3
+I`eaMl<8MKf6kI`nHJ2C]63
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1797841514
+8../rtl/ov5640/capture.v
+F../rtl/ov5640/capture.v
+L0 2
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1797844783.000000
+!s107 ..\rtl\ov5640\..\param.v|../rtl/ov5640/capture.v|
+!s90 -reportprogress|300|../rtl/ov5640/capture.v|
+!i113 1
+Z5 tCvgOpt 0
+vcapture_tb
+R1
+!i10b 1
+!s100 nnodW>XEG8TWgb2nM1N@P3
+Il]@O`7JbmMU3G[IkGO4600
+R2
+R0
+w1797844440
+8capture_tb.v
+Fcapture_tb.v
+L0 3
+R3
+r1
+!s85 0
+31
+R4
+!s107 ../rtl/param.v|capture_tb.v|
+!s90 -reportprogress|300|capture_tb.v|
+!i113 1
+R5
+vcfg_ctrl
+Z6 !s110 1797836824
+!i10b 1
+!s100 oN`8YSzW9m5H_dXHZ`]mC3
+IH7=W@9dH@LfiZMC14eh6G2
+R2
+R0
+w1797822976
+8../rtl/ov5640/cfg_ctrl.v
+F../rtl/ov5640/cfg_ctrl.v
+L0 2
+R3
+r1
+!s85 0
+31
+Z7 !s108 1797836824.000000
+!s107 ..\rtl\ov5640\..\param.v|../rtl/ov5640/cfg_ctrl.v|
+!s90 -reportprogress|300|../rtl/ov5640/cfg_ctrl.v|
+!i113 1
+R5
+vcfg_tb
+!s110 1797836823
+!i10b 1
+!s100 6Xk`J;Rk:[7T]Un`U<SIn3
+IdP9VD[1:K^aE35fe2XQ2C3
+R2
+R0
+w1797836798
+8cfg_tb.v
+Fcfg_tb.v
+L0 2
+R3
+r1
+!s85 0
+31
+!s108 1797836823.000000
+!s107 cfg_tb.v|
+!s90 -reportprogress|300|cfg_tb.v|
+!i113 1
+R5
+vcfg_top
+R6
+!i10b 1
+!s100 9QhP>?bZ<if69Y7AL8B8W2
+Ij4KNQ>GT5Ll[RS=ZEm3VW1
+R2
+R0
+w1797823775
+8../rtl/ov5640/cfg_top.v
+F../rtl/ov5640/cfg_top.v
+L0 1
+R3
+r1
+!s85 0
+31
+R7
+!s107 ../rtl/ov5640/cfg_top.v|
+!s90 -reportprogress|300|../rtl/ov5640/cfg_top.v|
+!i113 1
+R5
+viic_intf
+R6
+!i10b 1
+!s100 UaO@PFa]8PkmYfB^MEGl[3
+IbbocofYRIFcSS`QG;cN`m3
+R2
+R0
+w1788241638
+8../rtl/ov5640/iic_intf.v
+F../rtl/ov5640/iic_intf.v
+L0 1
+R3
+r1
+!s85 0
+31
+R7
+!s107 ../rtl/ov5640/iic_intf.v|
+!s90 -reportprogress|300|../rtl/ov5640/iic_intf.v|
+!i113 1
+R5

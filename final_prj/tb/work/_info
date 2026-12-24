@@ -1,0 +1,367 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/final_prj/tb
+vadaptive_bin
+Z1 !s110 1798107282
+!i10b 1
+!s100 DoHdW`oUY61nz_inFcFII0
+I1P^dG^<g0IdGkLg0j4<DT3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+Z3 w1798106438
+8../rtl/img/adaptive_bin.v
+F../rtl/img/adaptive_bin.v
+L0 8
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1798107282.000000
+Z6 !s107 ..\rtl\param.v|tb_smart_vision_guard.v|../rtl/vga_hud_osd.v|../rtl/vga_driver.v|../rtl/periph/uart_telemetry.v|../rtl/periph/ws2812_radar.v|../rtl/periph/beep_ctrl.v|../rtl/app/sys_fsm_ctrl.v|../rtl/app/grid_intrusion_detector.v|../rtl/app/key_sw_ctrl.v|../rtl/img/img_process_top.v|../rtl/img/morph_3x3.v|../rtl/img/sobel_gray_3x3.v|../rtl/img/adaptive_bin.v|../rtl/img/gauss_sharpen_3x3.v|../rtl/img/rgb565_gray.v|../rtl/img/line_buf_3x3.v|
+Z7 !s90 -work|work|../rtl/img/line_buf_3x3.v|../rtl/img/rgb565_gray.v|../rtl/img/gauss_sharpen_3x3.v|../rtl/img/adaptive_bin.v|../rtl/img/sobel_gray_3x3.v|../rtl/img/morph_3x3.v|../rtl/img/img_process_top.v|../rtl/app/key_sw_ctrl.v|../rtl/app/grid_intrusion_detector.v|../rtl/app/sys_fsm_ctrl.v|../rtl/periph/beep_ctrl.v|../rtl/periph/ws2812_radar.v|../rtl/periph/uart_telemetry.v|../rtl/vga_driver.v|../rtl/vga_hud_osd.v|tb_smart_vision_guard.v|
+!i113 1
+Z8 o-work work
+Z9 tCvgOpt 0
+vbeep_ctrl
+R1
+!i10b 1
+!s100 nX1]C8dBKhQW?f;1cfZId1
+IM9b?NNl`NFD6mZzOd3k0E2
+R2
+R0
+Z10 w1798106767
+8../rtl/periph/beep_ctrl.v
+F../rtl/periph/beep_ctrl.v
+L0 8
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vcfg_ctrl
+Z11 !s110 1798110485
+!i10b 1
+!s100 ozk6?f^Qm;4g8M9GCOOA43
+IT2ZUN@3bG>jJPE`hWhPJD3
+R2
+R0
+Z12 w1798110432
+8../rtl/ov5640/cfg_ctrl.v
+F../rtl/ov5640/cfg_ctrl.v
+L0 2
+R4
+r1
+!s85 0
+31
+Z13 !s108 1798110484.000000
+Z14 !s107 ..\rtl\ov5640\..\param.v|tb_smart_vision_guard.v|../rtl/vga_hud_osd.v|../rtl/app/grid_intrusion_detector.v|../rtl/img/img_process_top.v|../rtl/img/morph_3x3.v|../rtl/img/sobel_gray_3x3.v|../rtl/ov5640/cfg_ctrl.v|
+Z15 !s90 -work|work|../rtl/ov5640/cfg_ctrl.v|../rtl/img/sobel_gray_3x3.v|../rtl/img/morph_3x3.v|../rtl/img/img_process_top.v|../rtl/app/grid_intrusion_detector.v|../rtl/vga_hud_osd.v|tb_smart_vision_guard.v|
+!i113 1
+R8
+R9
+vgauss_sharpen_3x3
+R1
+!i10b 1
+!s100 Ok5H[a0^_2=9FkOR1E<PK0
+I7LV?9gmijZ>bhEijZn3bI1
+R2
+R0
+R3
+8../rtl/img/gauss_sharpen_3x3.v
+F../rtl/img/gauss_sharpen_3x3.v
+L0 8
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vgrid_intrusion_detector
+!s110 1798110746
+!i10b 1
+!s100 MaoS^:ciEoicH::20]>X>1
+I::[DQL0kdkmIM^GXC4FkM3
+R2
+R0
+w1798110701
+8../rtl/app/grid_intrusion_detector.v
+F../rtl/app/grid_intrusion_detector.v
+L0 15
+R4
+r1
+!s85 0
+31
+!s108 1798110746.000000
+!s107 ../rtl/app/grid_intrusion_detector.v|
+!s90 -work|work|../rtl/app/grid_intrusion_detector.v|
+!i113 1
+R8
+R9
+vimg_process_top
+R11
+!i10b 1
+!s100 >nJokPgb<B3`zTQdB9@kl0
+I1mf>]i:BB6O4W>NZV`Van1
+R2
+R0
+R12
+8../rtl/img/img_process_top.v
+F../rtl/img/img_process_top.v
+L0 12
+R4
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R8
+R9
+vkey_sw_ctrl
+R1
+!i10b 1
+!s100 AI0:G07Glk_Jh<Z]XKKPg2
+IcZkoQWHLnKYogj:]JIebF1
+R2
+R0
+Z16 w1798106559
+8../rtl/app/key_sw_ctrl.v
+F../rtl/app/key_sw_ctrl.v
+L0 4
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vline_buf_3x3
+R1
+!i10b 1
+!s100 7]GOAzQFzgZ]hAmgn<3G32
+IDD[VT8A[H_<N0YUN^^MI<2
+R2
+R0
+R3
+8../rtl/img/line_buf_3x3.v
+F../rtl/img/line_buf_3x3.v
+L0 10
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vmorph_3x3
+R11
+!i10b 1
+!s100 O5SWQflHSlTTX0bljUd>C2
+I0Y4F=Pzi;7^LfBCO86DW>2
+R2
+R0
+R12
+8../rtl/img/morph_3x3.v
+F../rtl/img/morph_3x3.v
+L0 11
+R4
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R8
+R9
+vrgb565_gray
+R1
+!i10b 1
+!s100 Q[kb4i2E?[T5>YY6OoWMQ0
+IMBT46zM8Hb4@@P<N0lW?M0
+R2
+R0
+R3
+8../rtl/img/rgb565_gray.v
+F../rtl/img/rgb565_gray.v
+L0 5
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vsobel_gray_3x3
+R11
+!i10b 1
+!s100 zcc?j?WmLL7Y5SVa63NTM2
+I]WmG<Z>GS;iml06M?H7Me3
+R2
+R0
+R12
+8../rtl/img/sobel_gray_3x3.v
+F../rtl/img/sobel_gray_3x3.v
+L0 8
+R4
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R8
+R9
+vsys_fsm_ctrl
+R1
+!i10b 1
+!s100 ZmhiXG9D]4YgbSbG@cKD@1
+I?2]_e<eIoW4m80QVhO5Kz3
+R2
+R0
+R16
+8../rtl/app/sys_fsm_ctrl.v
+F../rtl/app/sys_fsm_ctrl.v
+L0 24
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vtb_smart_vision_guard
+R11
+!i10b 1
+!s100 iAciP7n:Z=l7?9QC5LEf<0
+Ik?ClO;k:6BWDF=Z9n`i4;2
+R2
+R0
+R12
+8tb_smart_vision_guard.v
+Ftb_smart_vision_guard.v
+Z17 L0 13
+R4
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R8
+R9
+vuart_telemetry
+R1
+!i10b 1
+!s100 C4LUEUN3ke=SZk`ojoXhk1
+I5^oecbb]F7JL<hSW85SLC2
+R2
+R0
+R10
+8../rtl/periph/uart_telemetry.v
+F../rtl/periph/uart_telemetry.v
+L0 9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vvga_driver
+R1
+!i10b 1
+!s100 XS[Og2g^PDai]MlmNJ`SB0
+I1_SV2_ZVZ5GE]H57XY]nl3
+R2
+R0
+R10
+8../rtl/vga_driver.v
+F../rtl/vga_driver.v
+L0 6
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9
+vvga_hud_osd
+R11
+!i10b 1
+!s100 =LdemGFGlI=_Un3`b:JfJ2
+IDa;Mf4lLR<JfPMISi12EC3
+R2
+R0
+R12
+8../rtl/vga_hud_osd.v
+F../rtl/vga_hud_osd.v
+L0 8
+R4
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R8
+R9
+vws2812_radar
+R1
+!i10b 1
+!s100 GT=U`RYX:8JakdgYfz]X83
+ICXdozf5J8NjAaGWCRnef>3
+R2
+R0
+R10
+8../rtl/periph/ws2812_radar.v
+F../rtl/periph/ws2812_radar.v
+R17
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!i113 1
+R8
+R9

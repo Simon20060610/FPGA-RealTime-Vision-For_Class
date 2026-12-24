@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Dec 24 19:16:49 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : smart_vision_guard
+Top-level Entity Name : sys_top
+Family : Cyclone IV E
+Total logic elements : 6,199
+    Total combinational functions : 4,954
+    Dedicated logic registers : 2,971
+Total registers : 2971
+Total pins : 106
+Total virtual pins : 0
+Total memory bits : 143,578
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

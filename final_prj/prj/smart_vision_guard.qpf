@@ -1,0 +1,3 @@
+QUARTUS_VERSION = "18.1"
+DATE = "18:00:00  December 24, 2026"
+PROJECT_REVISION = "smart_vision_guard"
