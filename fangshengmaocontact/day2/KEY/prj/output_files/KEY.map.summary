@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Tue Dec 15 17:11:23 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : KEY
+Top-level Entity Name : led
+Family : Cyclone IV E
+Total logic elements : 96
+    Total combinational functions : 94
+    Dedicated logic registers : 58
+Total registers : 58
+Total pins : 8
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

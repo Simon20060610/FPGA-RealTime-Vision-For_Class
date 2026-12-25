@@ -5,7 +5,7 @@
 | Contributor | Projects and resources |
 |---|---|
 | [Simon20060610](Simon’s_Version/README.md) | [Lab guide](Simon’s_Version/vision/README.md) and [Day 14 Quartus project](Simon’s_Version/day14/prj/top.qpf) |
-| [fangshengmaocontact](fangshengmaocontact/) | [SmartVision Guard](fangshengmaocontact/final_prj/README.md), [Quartus project](fangshengmaocontact/final_prj/prj/smart_vision_guard.qpf), [Day 1 setup](fangshengmaocontact/day1/), Days 5–9 and [course documents](fangshengmaocontact/docs/) |
+| [fangshengmaocontact](fangshengmaocontact/) | [SmartVision Guard (Team Final Project)](fangshengmaocontact/final_prj/README.md), [Quartus project](fangshengmaocontact/final_prj/prj/smart_vision_guard.qpf), Days 1–9 ([Day 1](fangshengmaocontact/day1/)–[Day 9](fangshengmaocontact/day9/)) and [course documents](fangshengmaocontact/docs/) |
 
 The overview and build instructions below cover Simon’s implementation.
 

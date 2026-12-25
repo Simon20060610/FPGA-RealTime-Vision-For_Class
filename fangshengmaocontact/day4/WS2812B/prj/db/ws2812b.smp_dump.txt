@@ -1,0 +1,6 @@
+
+State Machine - |WS2812B|state_c
+Name state_c.RST state_c.DATA state_c.IDLE 
+state_c.IDLE 0 0 0 
+state_c.DATA 0 1 1 
+state_c.RST 1 0 1 
