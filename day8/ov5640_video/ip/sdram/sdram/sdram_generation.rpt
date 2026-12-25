@@ -1,0 +1,82 @@
+Info: Starting: Create simulation model
+Info: qsys-generate D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram.qsys --simulation=VERILOG --allow-mixed-language-simulation --output-directory=D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram\simulation --family="Cyclone IV E" --part=EP4CE6F17C8
+Progress: Loading sdram/sdram.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 18.1]
+Progress: Parameterizing module clk_0
+Progress: Adding sdram [altera_avalon_new_sdram_controller 18.1]
+Progress: Parameterizing module sdram
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: sdram.sdram: SDRAM Controller will only be supported in Quartus Prime Standard Edition in the future release.
+Info: sdram: Generating sdram "sdram" for SIM_VERILOG
+Info: sdram: Starting RTL generation for module 'sdram_sdram'
+Info: sdram:   Generation command is [exec D:/intelfpga/18.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga/18.1/quartus/bin64/perl/lib -I D:/intelfpga/18.1/quartus/sopc_builder/bin/europa -I D:/intelfpga/18.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga/18.1/quartus/sopc_builder/bin -I D:/intelfpga/18.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga/18.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_new_sdram_controller -- D:/intelfpga/18.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_new_sdram_controller/generate_rtl.pl --name=sdram_sdram --dir=C:/Users/bolin/AppData/Local/Temp/alt0700_8850278087113151435.dir/0002_sdram_gen/ --quartus_dir=D:/intelfpga/18.1/quartus --verilog --config=C:/Users/bolin/AppData/Local/Temp/alt0700_8850278087113151435.dir/0002_sdram_gen//sdram_sdram_component_configuration.pl  --do_build_sim=1    --sim_dir=C:/Users/bolin/AppData/Local/Temp/alt0700_8850278087113151435.dir/0002_sdram_gen/  ]
+Info: sdram: Done RTL generation for module 'sdram_sdram'
+Info: sdram: "sdram" instantiated altera_avalon_new_sdram_controller "sdram"
+Info: rst_controller: "sdram" instantiated altera_reset_controller "rst_controller"
+Info: sdram: Done "sdram" with 3 modules, 5 files
+Info: qsys-generate succeeded.
+Info: Finished: Create simulation model
+Info: Starting: Create Modelsim Project.
+Info: sim-script-gen --spd=D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram\sdram.spd --output-directory=D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ --use-relative-paths=true
+Info: Doing: ip-make-simscript --spd=D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram\sdram.spd --output-directory=D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ --use-relative-paths=true
+Info: Generating the following file(s) for MODELSIM simulator in D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ directory:
+Info: 	mentor/msim_setup.tcl
+Info: Generating the following file(s) for VCS simulator in D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ directory:
+Info: 	synopsys/vcs/vcs_setup.sh
+Info: Generating the following file(s) for VCSMX simulator in D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ directory:
+Info: 	synopsys/vcsmx/synopsys_sim.setup
+Info: 	synopsys/vcsmx/vcsmx_setup.sh
+Info: Generating the following file(s) for NCSIM simulator in D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ directory:
+Info: 	cadence/cds.lib
+Info: 	cadence/hdl.var
+Info: 	cadence/ncsim_setup.sh
+Info: 	2 .cds.lib files in cadence/cds_libs/ directory
+Info: Generating the following file(s) for RIVIERA simulator in D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/ directory:
+Info: 	aldec/rivierapro_setup.tcl
+Info: For information on how to simulate your IP, see the explanatory comments in the simulator-specific subdirectories under D:/intelfpga/18.1/code/fpga/ov5640_video/ip/sdram/sdram/simulation/.
+Info: Regenerate these scripts whenever you make any change to any Quartus-generated IP in your project.
+Info: Finished: Create Modelsim Project.
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram.qsys --block-symbol-file --output-directory=D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram --family="Cyclone IV E" --part=EP4CE6F17C8
+Progress: Loading sdram/sdram.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 18.1]
+Progress: Parameterizing module clk_0
+Progress: Adding sdram [altera_avalon_new_sdram_controller 18.1]
+Progress: Parameterizing module sdram
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: sdram.sdram: SDRAM Controller will only be supported in Quartus Prime Standard Edition in the future release.
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram.qsys --synthesis=VERILOG --greybox --output-directory=D:\intelfpga\18.1\code\fpga\ov5640_video\ip\sdram\sdram\synthesis --family="Cyclone IV E" --part=EP4CE6F17C8
+Progress: Loading sdram/sdram.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 18.1]
+Progress: Parameterizing module clk_0
+Progress: Adding sdram [altera_avalon_new_sdram_controller 18.1]
+Progress: Parameterizing module sdram
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: sdram.sdram: SDRAM Controller will only be supported in Quartus Prime Standard Edition in the future release.
+Info: sdram: Generating sdram "sdram" for QUARTUS_SYNTH
+Info: sdram: Starting RTL generation for module 'sdram_sdram'
+Info: sdram:   Generation command is [exec D:/intelfpga/18.1/quartus/bin64/perl/bin/perl.exe -I D:/intelfpga/18.1/quartus/bin64/perl/lib -I D:/intelfpga/18.1/quartus/sopc_builder/bin/europa -I D:/intelfpga/18.1/quartus/sopc_builder/bin/perl_lib -I D:/intelfpga/18.1/quartus/sopc_builder/bin -I D:/intelfpga/18.1/quartus/../ip/altera/sopc_builder_ip/common -I D:/intelfpga/18.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_new_sdram_controller -- D:/intelfpga/18.1/quartus/../ip/altera/sopc_builder_ip/altera_avalon_new_sdram_controller/generate_rtl.pl --name=sdram_sdram --dir=C:/Users/bolin/AppData/Local/Temp/alt0700_8850278087113151435.dir/0005_sdram_gen/ --quartus_dir=D:/intelfpga/18.1/quartus --verilog --config=C:/Users/bolin/AppData/Local/Temp/alt0700_8850278087113151435.dir/0005_sdram_gen//sdram_sdram_component_configuration.pl  --do_build_sim=0  ]
+Info: sdram: Done RTL generation for module 'sdram_sdram'
+Info: sdram: "sdram" instantiated altera_avalon_new_sdram_controller "sdram"
+Info: rst_controller: "sdram" instantiated altera_reset_controller "rst_controller"
+Info: sdram: Done "sdram" with 3 modules, 5 files
+Info: Generating third-party timing and resource estimation model ...
+Info: Done generating third-party timing and resource estimation model.
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis

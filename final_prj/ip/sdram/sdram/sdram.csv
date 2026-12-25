@@ -1,0 +1,22 @@
+# system info sdram on 2026.09.04.11:59:46
+system_info:
+name,value
+DEVICE,EP4CE6F17C8
+DEVICE_FAMILY,Cyclone IV E
+GENERATION_ID,1788494384
+#
+#
+# Files generated for sdram on 2026.09.04.11:59:46
+files:
+filepath,kind,attributes,module,is_top
+simulation/sdram.v,VERILOG,,sdram,true
+simulation/submodules/sdram_sdram.v,VERILOG,,sdram_sdram,false
+simulation/submodules/altera_reset_controller.v,VERILOG,,altera_reset_controller,false
+simulation/submodules/altera_reset_synchronizer.v,VERILOG,,altera_reset_controller,false
+simulation/submodules/altera_reset_controller.sdc,SDC,,altera_reset_controller,false
+#
+# Map from instance-path to kind of module
+instances:
+instancePath,module
+sdram.sdram,sdram_sdram
+sdram.rst_controller,altera_reset_controller

@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Thu Dec 24 17:04:09 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : ov5640_video
+Top-level Entity Name : sys_top
+Family : Cyclone IV E
+Total logic elements : 1,493
+    Total combinational functions : 1,229
+    Dedicated logic registers : 727
+Total registers : 727
+Total pins : 75
+Total virtual pins : 0
+Total memory bits : 65,536
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 1

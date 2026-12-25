@@ -1,0 +1,33 @@
+
+State Machine - |ov5640_test_top|iic_intf:u_iic_intf|state_c
+Name state_c.STOP state_c.S_ACK state_c.R_ACK state_c.RD_DATA state_c.WR_DATA state_c.START state_c.IDLE 
+state_c.IDLE 0 0 0 0 0 0 0 
+state_c.START 0 0 0 0 0 1 1 
+state_c.WR_DATA 0 0 0 0 1 0 1 
+state_c.RD_DATA 0 0 0 1 0 0 1 
+state_c.R_ACK 0 0 1 0 0 0 1 
+state_c.S_ACK 0 1 0 0 0 0 1 
+state_c.STOP 1 0 0 0 0 0 1 
+
+State Machine - |ov5640_test_top|ov5640_init_ctrl:u_init_ctrl|next_after_gap
+Name next_after_gap.S_REG_LAU next_after_gap.S_ID_H_LAU next_after_gap.S_ID_L_LAU next_after_gap.S_SCAN_LAU 
+next_after_gap.S_ID_H_LAU 0 0 0 0 
+next_after_gap.S_ID_L_LAU 0 1 1 0 
+next_after_gap.S_REG_LAU 1 1 0 0 
+next_after_gap.S_SCAN_LAU 0 1 0 1 
+
+State Machine - |ov5640_test_top|ov5640_init_ctrl:u_init_ctrl|state_c
+Name state_c.S_DONE state_c.S_SCAN_WAI state_c.S_SCAN_LAU state_c.S_GAP state_c.S_REG_WAI state_c.S_REG_LAU state_c.S_ID_L_WAI state_c.S_ID_L_LAU state_c.S_ID_H_WAI state_c.S_ID_H_LAU state_c.S_PWR_WAIT state_c.S_PWR_RST state_c.S_PWR_PWDN 
+state_c.S_PWR_PWDN 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state_c.S_PWR_RST 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state_c.S_PWR_WAIT 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state_c.S_ID_H_LAU 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state_c.S_ID_H_WAI 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state_c.S_ID_L_LAU 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state_c.S_ID_L_WAI 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state_c.S_REG_LAU 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state_c.S_REG_WAI 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state_c.S_GAP 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state_c.S_SCAN_LAU 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state_c.S_SCAN_WAI 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state_c.S_DONE 1 0 0 0 0 0 0 0 0 0 0 0 1 

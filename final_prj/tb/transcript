@@ -1,0 +1,32 @@
+# vsim -c -do "run -all; quit -f" work.tb_smart_vision_guard 
+# Start time: 19:12:26 on Dec 24,2026
+# Loading work.tb_smart_vision_guard
+# Loading work.key_sw_ctrl
+# Loading work.sys_fsm_ctrl
+# Loading work.img_process_top
+# Loading work.rgb565_gray
+# Loading work.gauss_sharpen_3x3
+# Loading work.line_buf_3x3
+# Loading work.adaptive_bin
+# Loading work.sobel_gray_3x3
+# Loading work.morph_3x3
+# Loading work.grid_intrusion_detector
+# Loading work.beep_ctrl
+# Loading work.ws2812_radar
+# Loading work.uart_telemetry
+# run -all
+# [T1] DISARM warm-up: state=0 frame_mean=67
+# [T2] After CALIB+ARM: state=2 (expect 2=ARMED) calib_done=1 mean=67
+# [T3] Lighting +70 & speckle test: state=2 (expect 2=ARMED) active_cells=0 mean=141
+# [T4] Warning intrusion: state=3 (expect 3=WARN) mode=3 bbox=(1..1,1..1) vld=1
+# [T5] Core ALARM intrusion: state=4 (expect 4=ALARM) alarm_cnt=01 cell(3,3)=3 bbox=(3..5,3..5)
+# [T6] Recovery after clear: state=2 (expect 2=ARMED) alarm_cnt=01
+# [T7] Peripheral check: isp_frames_ok=25 ws_edges=3388 beep_edges=2 uart_pkts=37
+# ================ ALL SIMULATION TESTS PASSED! ================
+# ** Note: $stop    : tb_smart_vision_guard.v(432)
+#    Time: 4084926 ns  Iteration: 1  Instance: /tb_smart_vision_guard
+# Break in Module tb_smart_vision_guard at tb_smart_vision_guard.v line 432
+# Stopped at tb_smart_vision_guard.v line 432
+#  quit -f
+# End time: 19:12:33 on Dec 24,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0

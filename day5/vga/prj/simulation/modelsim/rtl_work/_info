@@ -1,0 +1,142 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/simulation/modelsim
+vpll
+Z1 !s110 1797577524
+!i10b 1
+!s100 fH[:jL<GhgXhWXV8@hY7P2
+I]1c9obC5`BH`ZoQ=adE<E1
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1797577399
+8D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/ip/pll/pll.v
+FD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/ip/pll/pll.v
+L0 39
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1797577524.000000
+!s107 D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/ip/pll/pll.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/ip/pll|D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/ip/pll/pll.v|
+!i113 1
+Z5 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/ip/pll
+Z6 tCvgOpt 0
+vpll_altpll
+R1
+!i10b 1
+!s100 _:Q00OMPg3JGJHKOFCkKV1
+I8=L4VXSVh<fA3mzK0nKSU2
+R2
+R0
+w1797577434
+8D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/db/pll_altpll.v
+FD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/db/pll_altpll.v
+L0 30
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/db/pll_altpll.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/db|D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/db/pll_altpll.v|
+!i113 1
+R5
+!s92 -vlog01compat -work work +incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/db
+R6
+vtb
+R1
+!i10b 1
+!s100 V[3YYMPOI68hAdO0H:8I>0
+IoReO40::Om^0Mo>36E`;:2
+R2
+R0
+Z7 w1797577007
+8D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/../tb/tb.v
+FD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/../tb/tb.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/../tb/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/../tb|D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/../tb/tb.v|
+!i113 1
+R5
+!s92 -vlog01compat -work work +incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/prj/../tb
+R6
+vvga_display
+R1
+!i10b 1
+!s100 k[=aA7iJI5O;5Ph<af<=>1
+IMJN5mfg5ScV?_`H_OONa62
+R2
+R0
+R7
+8D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_display.v
+FD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_display.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_display.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl|D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_display.v|
+!i113 1
+R5
+Z8 !s92 -vlog01compat -work work +incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl
+R6
+vvga_interface
+R1
+!i10b 1
+!s100 F]Xe5[RX?8YJakkoGfQd91
+Inoi52H21LPzdNjB]@X`9>2
+R2
+R0
+R7
+8D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_interface.v
+FD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_interface.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_interface.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl|D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_interface.v|
+!i113 1
+R5
+R8
+R6
+vvga_top
+R1
+!i10b 1
+!s100 U=`hXQgDPYZhm0_ee8k591
+ImJPDfdHGb]g6iZ0:Fel970
+R2
+R0
+R7
+8D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_top.v
+FD:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_top.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl|D:/05_Prj/haiyunFPGA/FPGA-RealTime-Vision-For_Class/day5/vga/rtl/vga_top.v|
+!i113 1
+R5
+R8
+R6

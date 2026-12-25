@@ -1,0 +1,142 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dD:/intelfpga/18.1/code/vga/prj/simulation/modelsim
+vpll
+Z1 !s110 1797562436
+!i10b 1
+!s100 fH[:jL<GhgXhWXV8@hY7P2
+IIji0mBT:oz[^O8PH8A]QY0
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1797555455
+8D:/intelfpga/18.1/code/vga/ip/pll/pll.v
+FD:/intelfpga/18.1/code/vga/ip/pll/pll.v
+L0 39
+Z3 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z4 !s108 1797562436.000000
+!s107 D:/intelfpga/18.1/code/vga/ip/pll/pll.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/intelfpga/18.1/code/vga/ip/pll|D:/intelfpga/18.1/code/vga/ip/pll/pll.v|
+!i113 1
+Z5 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+D:/intelfpga/18.1/code/vga/ip/pll
+Z6 tCvgOpt 0
+vpll_altpll
+R1
+!i10b 1
+!s100 _:Q00OMPg3JGJHKOFCkKV1
+IoBLTSkl[k7CUB_C91=lAN3
+R2
+R0
+w1797562339
+8D:/intelfpga/18.1/code/vga/prj/db/pll_altpll.v
+FD:/intelfpga/18.1/code/vga/prj/db/pll_altpll.v
+L0 30
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/intelfpga/18.1/code/vga/prj/db/pll_altpll.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/intelfpga/18.1/code/vga/prj/db|D:/intelfpga/18.1/code/vga/prj/db/pll_altpll.v|
+!i113 1
+R5
+!s92 -vlog01compat -work work +incdir+D:/intelfpga/18.1/code/vga/prj/db
+R6
+vtb
+R1
+!i10b 1
+!s100 :]EY0jViDUMe7n6j0UT;^0
+I6QdS9he@N2MURA<bQWX>f1
+R2
+R0
+w1797562190
+8D:/intelfpga/18.1/code/vga/prj/../tb/tb.v
+FD:/intelfpga/18.1/code/vga/prj/../tb/tb.v
+L0 2
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/intelfpga/18.1/code/vga/prj/../tb/tb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/intelfpga/18.1/code/vga/prj/../tb|D:/intelfpga/18.1/code/vga/prj/../tb/tb.v|
+!i113 1
+R5
+!s92 -vlog01compat -work work +incdir+D:/intelfpga/18.1/code/vga/prj/../tb
+R6
+vvga_display
+R1
+!i10b 1
+!s100 k[=aA7iJI5O;5Ph<af<=>1
+IHeXm6eX6F1n2hG0T]<L<X1
+R2
+R0
+w1797560918
+8D:/intelfpga/18.1/code/vga/rtl/vga_display.v
+FD:/intelfpga/18.1/code/vga/rtl/vga_display.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/intelfpga/18.1/code/vga/rtl/vga_display.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/intelfpga/18.1/code/vga/rtl|D:/intelfpga/18.1/code/vga/rtl/vga_display.v|
+!i113 1
+R5
+Z7 !s92 -vlog01compat -work work +incdir+D:/intelfpga/18.1/code/vga/rtl
+R6
+vvga_interface
+R1
+!i10b 1
+!s100 3aUUVG=kCzWT3[Zf@Njl<0
+IO]2>9cRZ4`d`XP9=B7MfF1
+R2
+R0
+w1797559178
+8D:/intelfpga/18.1/code/vga/rtl/vga_interface.v
+FD:/intelfpga/18.1/code/vga/rtl/vga_interface.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/intelfpga/18.1/code/vga/rtl/vga_interface.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/intelfpga/18.1/code/vga/rtl|D:/intelfpga/18.1/code/vga/rtl/vga_interface.v|
+!i113 1
+R5
+R7
+R6
+vvga_top
+R1
+!i10b 1
+!s100 U=`hXQgDPYZhm0_ee8k591
+ISkZP`mXB2fDYKkEI17h6?2
+R2
+R0
+w1797561604
+8D:/intelfpga/18.1/code/vga/rtl/vga_top.v
+FD:/intelfpga/18.1/code/vga/rtl/vga_top.v
+L0 1
+R3
+r1
+!s85 0
+31
+R4
+!s107 D:/intelfpga/18.1/code/vga/rtl/vga_top.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+D:/intelfpga/18.1/code/vga/rtl|D:/intelfpga/18.1/code/vga/rtl/vga_top.v|
+!i113 1
+R5
+R7
+R6

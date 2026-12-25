@@ -1,0 +1,16 @@
+Fitter Status : Successful - Mon Dec 21 23:01:12 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : ov5640_test
+Top-level Entity Name : ov5640_test_top
+Family : Cyclone IV E
+Device : EP4CE6F17C8
+Timing Models : Final
+Total logic elements : 1,667 / 6,272 ( 27 % )
+    Total combinational functions : 1,584 / 6,272 ( 25 % )
+    Dedicated logic registers : 639 / 6,272 ( 10 % )
+Total registers : 639
+Total pins : 59 / 180 ( 33 % )
+Total virtual pins : 0
+Total memory bits : 153,600 / 276,480 ( 56 % )
+Embedded Multiplier 9-bit elements : 0 / 30 ( 0 % )
+Total PLLs : 1 / 2 ( 50 % )

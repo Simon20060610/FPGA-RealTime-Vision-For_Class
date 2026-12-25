@@ -1,0 +1,40 @@
+# vsim -c -L altera_mf_ver sdram_ctrl_tb -do "run -all; quit -f" 
+# Start time: 21:17:11 on Dec 22,2026
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_day7_sdram.sdram_ctrl_tb
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_day7_sdram.sdram_ctrl
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_day7_sdram.wr_fifo
+# Loading altera_mf_ver.dcfifo
+# Loading altera_mf_ver.dcfifo_mixed_widths
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading altera_mf_ver.dcfifo_low_latency
+# Loading altera_mf_ver.ALTERA_MF_HINT_EVALUATION
+# Loading altera_mf_ver.dcfifo_dffpipe
+# Loading C:\Users\Administrator\.gemini\antigravity\brain\280796d2-40c7-46e8-a3fd-ad666050fcd8\scratch\msim_day7_sdram.rd_fifo
+# Loading altera_mf_ver.dcfifo_async
+# Loading altera_mf_ver.dcfifo_fefifo
+# ** Warning: (vsim-3017) /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v(31790): [TFMPC] - Too few port connections. Expected 14, found 13.
+#    Time: 0 ps  Iteration: 0  Instance: /sdram_ctrl_tb/dut/wr_fifo_inst/dcfifo_component/DCFIFO_MW File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v(31790): [TFMPC] - Missing connection for port 'eccstatus'.
+# ** Warning: (vsim-3017) /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v(31790): [TFMPC] - Too few port connections. Expected 14, found 13.
+#    Time: 0 ps  Iteration: 0  Instance: /sdram_ctrl_tb/dut/rd_fifo_inst/dcfifo_component/DCFIFO_MW File: /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v
+# ** Warning: (vsim-3722) /build/swbuild/SJ/nightly/18.1std/625/l64/work/modelsim/eda/sim_lib/altera_mf.v(31790): [TFMPC] - Missing connection for port 'eccstatus'.
+# run -all
+# === Test 1: Write Frame 1 to Bank 01 (with AVS waitrequest) ===
+# [PASS] Frame 1 stored cleanly in SDRAM Bank 01 (1024/1024 words)!
+# === Test 2: Drop Frame 2 while wr_finish_flag==1 ===
+# [PASS] Frame 2 dropped cleanly! Bank 01 intact & wr_fifo empty.
+# === Test 3: Ping-Pong Bank Swap & VGA Readback of Frame 1 ===
+# [INFO] 74225000 ns: Bank swapped! wr_bank=10 rd_bank=01
+# [PASS] VGA Frame 1: All 1024 pixels matched (0x1000..0x13ff)!
+# === Test 4: Concurrent R/W Arbitration & Frame 3 to Bank 10 ===
+# [INFO] 144645000 ns: Bank swapped! wr_bank=01 rd_bank=10
+# [PASS] VGA Frame 3: All 1024 pixels matched (0x3000..0x33ff)!
+# ------------------------------------------------------------
+# [SUMMARY] wr_bursts=4 rd_bursts=18 r/w_alternations=6 wait_stalls=1572 bank_swaps=2
+# ============================================================
+#   ALL DAY7 SDRAM_CTRL CHECKS PASSED!
+# ============================================================
+# ** Note: $finish    : sdram_ctrl_tb.v(371)
+#    Time: 165536900 ps  Iteration: 1  Instance: /sdram_ctrl_tb
+# End time: 21:17:11 on Dec 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 4

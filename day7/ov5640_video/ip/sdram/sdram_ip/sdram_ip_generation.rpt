@@ -1,0 +1,38 @@
+Info: Starting: Create block symbol file (.bsf)
+Info: qsys-generate D:\05_Prj\haiyunFPGA\FPGA-RealTime-Vision-For_Class\day7\ov5640_video\ip\sdram\sdram_ip.qsys --block-symbol-file --output-directory=D:\05_Prj\haiyunFPGA\FPGA-RealTime-Vision-For_Class\day7\ov5640_video\ip\sdram\sdram_ip --family="Cyclone IV E" --part=EP4CE6F17C8
+Progress: Loading sdram/sdram_ip.qsys
+Progress: Reading input file
+Progress: Adding SDRAM_IP [altera_avalon_new_sdram_controller 18.1]
+Progress: Parameterizing module SDRAM_IP
+Progress: Adding clk_0 [clock_source 18.1]
+Progress: Parameterizing module clk_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: sdram_ip.SDRAM_IP: SDRAM Controller will only be supported in Quartus Prime Standard Edition in the future release.
+Info: qsys-generate succeeded.
+Info: Finished: Create block symbol file (.bsf)
+Info: 
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate D:\05_Prj\haiyunFPGA\FPGA-RealTime-Vision-For_Class\day7\ov5640_video\ip\sdram\sdram_ip.qsys --synthesis=VERILOG --output-directory=D:\05_Prj\haiyunFPGA\FPGA-RealTime-Vision-For_Class\day7\ov5640_video\ip\sdram\sdram_ip\synthesis --family="Cyclone IV E" --part=EP4CE6F17C8
+Progress: Loading sdram/sdram_ip.qsys
+Progress: Reading input file
+Progress: Adding SDRAM_IP [altera_avalon_new_sdram_controller 18.1]
+Progress: Parameterizing module SDRAM_IP
+Progress: Adding clk_0 [clock_source 18.1]
+Progress: Parameterizing module clk_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: sdram_ip.SDRAM_IP: SDRAM Controller will only be supported in Quartus Prime Standard Edition in the future release.
+Info: sdram_ip: Generating sdram_ip "sdram_ip" for QUARTUS_SYNTH
+Info: SDRAM_IP: Starting RTL generation for module 'sdram_ip_SDRAM_IP'
+Info: SDRAM_IP:   Generation command is [exec D:/01_download/quartus/quartus/bin64/perl/bin/perl.exe -I D:/01_download/quartus/quartus/bin64/perl/lib -I D:/01_download/quartus/quartus/sopc_builder/bin/europa -I D:/01_download/quartus/quartus/sopc_builder/bin/perl_lib -I D:/01_download/quartus/quartus/sopc_builder/bin -I D:/01_download/quartus/quartus/../ip/altera/sopc_builder_ip/common -I D:/01_download/quartus/quartus/../ip/altera/sopc_builder_ip/altera_avalon_new_sdram_controller -- D:/01_download/quartus/quartus/../ip/altera/sopc_builder_ip/altera_avalon_new_sdram_controller/generate_rtl.pl --name=sdram_ip_SDRAM_IP --dir=C:/Users/Administrator/AppData/Local/Temp/alt0809_3556117979698856895.dir/0002_SDRAM_IP_gen/ --quartus_dir=D:/01_download/quartus/quartus --verilog --config=C:/Users/Administrator/AppData/Local/Temp/alt0809_3556117979698856895.dir/0002_SDRAM_IP_gen//sdram_ip_SDRAM_IP_component_configuration.pl  --do_build_sim=0  ]
+Info: SDRAM_IP: Done RTL generation for module 'sdram_ip_SDRAM_IP'
+Info: SDRAM_IP: "sdram_ip" instantiated altera_avalon_new_sdram_controller "SDRAM_IP"
+Info: rst_controller: "sdram_ip" instantiated altera_reset_controller "rst_controller"
+Info: sdram_ip: Done "sdram_ip" with 3 modules, 5 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis
